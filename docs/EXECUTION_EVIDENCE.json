@@ -1,0 +1,151 @@
+{
+  "suite_version": "2.3.2",
+  "project_type": "landing",
+  "experience_mode": "showcase",
+  "capabilities": {
+    "has_ui": true,
+    "has_api_or_storage": false,
+    "creative_showcase": true,
+    "uses_gsap_plugins": true,
+    "uses_webgl": true,
+    "has_generated_assets": true,
+    "has_narrative_motion": true,
+    "selects_component_base": false
+  },
+  "skills_read": [
+    {
+      "name": "project-architect",
+      "references": ["routing.md", "workflow-and-gates.md", "security-and-autonomy.md", "fidelity-contract.md", "execution-evidence.md"]
+    },
+    {
+      "name": "product-engineering",
+      "references": ["product-and-mvp.md"]
+    },
+    {
+      "name": "premium-ux-ui",
+      "references": ["design-principles.md", "creative-quality-bar.md"]
+    },
+    {
+      "name": "creative-motion",
+      "references": ["motion-choice.md", "creative-showcase-protocol.md", "gsap-advanced.md", "webgl-3d.md"]
+    },
+    {
+      "name": "visual-production",
+      "references": ["asset-pipelines.md", "asset-checklist.md", "availability-and-asset-policy.md"]
+    },
+    {
+      "name": "quality-security",
+      "references": ["verification-gates.md", "security-review.md", "visual-acceptance.md", "performance-gates.md", "visual-quality-rubric.md"]
+    }
+  ],
+  "artifacts": {
+    "product": "docs/PRODUCT.md",
+    "design": "docs/planning/CREATIVE_DIRECTION.md",
+    "storyboard": "docs/production/STORYBOARD.md",
+    "planning": "docs/planning/MASTER_PLAN.md",
+    "manifest": "docs/production/ASSET_MANIFEST.json",
+    "decision_log": "docs/planning/DECISION_LOG.md",
+    "rubric": "docs/visual-review/RUBRIC.md",
+    "report": "docs/REPORT.md"
+  },
+  "decisions": {
+    "visual_pipeline": "A",
+    "visual_production": "Pipeline A. Los recursos (138 archivos de render, video, secuencias, SVG, GLB) son de Codex y no se modifican; la web los integra por manifiesto y añade sólo tipografía, líneas de luz y un shader de relighting sobre el render con su mapa de profundidad. El visor 3D en vivo se descartó por el gate G-3D (ADR-21).",
+    "art_direction": "MERIDIAN: una franja de luz recorre la película y donde toca el tiempo se vuelve visible. Ignición por shader, iris de zafiro, barrido de láminas, despiece por scroll y cierre del meridiano sobre el wordmark."
+  },
+  "visual_review": {
+    "captures": [
+      "docs/visual-review/f1-07/desktop-1440/the-origin.png",
+      "docs/visual-review/f1-07/desktop-1440/make-time-yours.png",
+      "docs/visual-review/f1-07/mobile-390/the-origin.png",
+      "docs/visual-review/f6-01/375-hero.png",
+      "docs/visual-review/f6-01/1920-hero.png",
+      "docs/visual-review/f6-01/2560-hero.png"
+    ],
+    "motion_frames": [
+      "docs/visual-review/g-hero/t0-dpr1.png",
+      "docs/visual-review/g-hero/t1_1-dpr1.png",
+      "docs/visual-review/g-hero/t2_4-dpr1.png",
+      "docs/visual-review/motion/desktop/the-origin-025.png",
+      "docs/visual-review/motion/desktop/the-origin-050.png",
+      "docs/visual-review/motion/desktop/the-origin-100.png",
+      "docs/visual-review/motion/desktop/beyond-precision-025.png",
+      "docs/visual-review/motion/desktop/beyond-precision-100.png",
+      "docs/visual-review/motion/mobile/final-moment-100.png"
+    ],
+    "rounds": 3,
+    "blockers_open": 0,
+    "quality_issues_open": [
+      "S7: aproximaciones del renderer de Codex visibles en macros (aliasing, espiral concéntrica); mejora sólo con CX-01..CX-04.",
+      "S11: rótulos funcionales de 11-13 px (índice, tags del despiece, botones de estación).",
+      "D1: craft→precision sin elemento visual compartido."
+    ]
+  },
+  "scope_exclusions": [
+    "Sin API, autenticación ni almacenamiento de servidor: no aplican los casos antiabuso de API/IDOR/carreras. La única entrada del cliente (query del configurador y localStorage) se valida con listas cerradas y se prueba en unit y E2E."
+  ],
+  "checks": [
+    {
+      "name": "build",
+      "status": "PASS",
+      "evidence": "npm run build: next build 16.4.6 con output export, TypeScript 6.0.3; npm run typecheck y npm run lint sin errores ni advertencias."
+    },
+    {
+      "name": "unit-tests",
+      "status": "PASS",
+      "evidence": "npm test: 73 tests (manifiesto de 138 assets, parser Range, contraste, capacidades, reducer y URL del configurador, proyección/iris, etapas del despiece, seguridad SVG, mediaReducer/frameMix, cleanup de ScrollTrigger)."
+    },
+    {
+      "name": "e2e",
+      "status": "PASS",
+      "evidence": "npx playwright test (desktop-1440 y mobile-390, Chromium con SwiftShader): 51 passed, 21 skipped (tests de un solo proyecto), incluido 1 fallo esperado documentado (idle rAF, ver limitations). Se verificó que un test crítico falla al romper la condición (alt del visor)."
+    },
+    {
+      "name": "visual-inspection",
+      "status": "PASS",
+      "evidence": "Capturas abiertas e inspeccionadas en 375/390/768/1024/1440/1920/2560 (docs/visual-review/f6-01), estática por capítulo en desktop y mobile (f1-07) y escenas sticky (motion). Sin desbordes horizontales (test en 7 viewports). Sólo Chromium."
+    },
+    {
+      "name": "visual-quality",
+      "status": "PASS",
+      "evidence": "Rúbrica S1-S12 en docs/visual-review/RUBRIC.md; 3 rondas; blockers_open = 0; defectos de calidad abiertos con motivo."
+    },
+    {
+      "name": "motion-review",
+      "status": "PASS",
+      "evidence": "RUBRIC.md D1-D10: fotogramas 0/25/50/75/100 % de cada escena en desktop 1440 y mobile 390 (docs/visual-review/motion) y gate G-HERO en 5 instantes y 2 DPR. D10 en GPU real: NOT_RUN."
+    },
+    {
+      "name": "accessibility",
+      "status": "PASS",
+      "evidence": "axe-core (wcag2a/aa/21aa/22aa) sin violaciones serious/critical en la edición estática (desktop y mobile) y en cada capítulo de la edición con movimiento; recorrido por teclado con foco visible y sin quedar bajo el header; toggle de movimiento, reduced-motion y sin JS probados. Lector de pantalla (NVDA/Narrator): NOT_RUN."
+    },
+    {
+      "name": "performance",
+      "status": "PASS",
+      "evidence": "Medido con scripts/check-budgets.mjs, measure-perf.mjs y measure-transfer.mjs: JS inicial 160,7 KB gz (<=170), CSS 8,2 KB, transferencia al cargar mobile 301 KB (<=350) y desktop 316 KB, 5,9 MB tras recorrido completo (<=9 MB), CLS 0,002 desktop / 0,015 mobile. LCP, INP y FPS en GPU real: NOT_RUN (software GL; LCP de Chromium headless no registra el poster)."
+    },
+    {
+      "name": "security-review",
+      "status": "PASS",
+      "evidence": "CSP por hashes generada (scripts/csp-hashes.mjs) y verificada sin violaciones con shader activo (npm run csp); sin terceros en runtime (test); query y localStorage validados; SVG inline validado en build y test; npm audit --omit=dev: 0 vulnerabilidades; sin scripts de instalación; búsqueda de secretos sin hallazgos."
+    },
+    {
+      "name": "viewer-3d",
+      "status": "BLOCKED",
+      "evidence": "Gate G-3D = NO-GO (ADR-21): el cristal de zafiro desenfoca la esfera y los FPS no son medibles sin GPU. RF-07 queda pendiente de CX-07."
+    },
+    {
+      "name": "real-devices",
+      "status": "NOT_RUN",
+      "evidence": "Sólo Chromium emulando viewports y touch; no se usaron dispositivos físicos, Safari ni Firefox."
+    }
+  ],
+  "limitations": [
+    "RF-07 (visor 3D) BLOCKED por el gate G-3D.",
+    "Idle rAF: GSAP 3.15.1 ScrollTrigger mantiene un bucle requestAnimationFrame permanente (~115/s medido); el código propio no tiene bucles en reposo. Test marcado como fallo esperado.",
+    "Calibre C01 conceptual: nunca se afirma precisión, reserva ni funcionamiento real.",
+    "Fidelidad de los recursos limitada por el origen (CGI estilizado; videos 1152x648, secuencias 960x540).",
+    "Datos de contacto del autor pendientes (A-02): el CTA final está deshabilitado y etiquetado."
+  ]
+}

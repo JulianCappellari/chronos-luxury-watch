@@ -1,0 +1,2634 @@
+{
+  "brand": "CHRONOS",
+  "collection": "ÉON 01",
+  "fileCount": 138,
+  "totalBytes": 22633200,
+  "root": "/assets/chronos/",
+  "files": [
+    {
+      "path": "configurator/champagne-carbon-back.webp",
+      "url": "/assets/chronos/configurator/champagne-carbon-back.webp",
+      "format": "webp",
+      "bytes": 27412,
+      "sha256": "928cdeac9f74bb233bd0444f6aaa5b82cc14b28311ffc7044a727a547699a309",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 900,
+      "height": 1080,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "fallback": "product/rear.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Selección explícita. Mantener la imagen anterior durante la carga."
+    },
+    {
+      "path": "configurator/champagne-carbon-front.webp",
+      "url": "/assets/chronos/configurator/champagne-carbon-front.webp",
+      "format": "webp",
+      "bytes": 29802,
+      "sha256": "7bf233f27001ac759017844f982c58b319c6c4db4142544f44abdd252d2bae96",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 900,
+      "height": 1080,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "fallback": "product/front.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Selección explícita. Mantener la imagen anterior durante la carga."
+    },
+    {
+      "path": "configurator/champagne-umber-back.webp",
+      "url": "/assets/chronos/configurator/champagne-umber-back.webp",
+      "format": "webp",
+      "bytes": 28432,
+      "sha256": "3356bafa34c3990bac15fd9d2a4ed41da2fa45dfec74e9c562ed579e8bd86e37",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 900,
+      "height": 1080,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "fallback": "product/rear.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Selección explícita. Mantener la imagen anterior durante la carga."
+    },
+    {
+      "path": "configurator/champagne-umber-front.webp",
+      "url": "/assets/chronos/configurator/champagne-umber-front.webp",
+      "format": "webp",
+      "bytes": 30510,
+      "sha256": "ffb54d6fac38018fa0e450fab67426ae6716c3b7eee85c192dbb8dc0e609830b",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 900,
+      "height": 1080,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "fallback": "product/front.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Selección explícita. Mantener la imagen anterior durante la carga."
+    },
+    {
+      "path": "configurator/obsidian-carbon-back.webp",
+      "url": "/assets/chronos/configurator/obsidian-carbon-back.webp",
+      "format": "webp",
+      "bytes": 24290,
+      "sha256": "eece8023165e119397b4849d0e030032dabebc671203d6d649d62a4dd2579c35",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 900,
+      "height": 1080,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "fallback": "product/rear.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Selección explícita. Mantener la imagen anterior durante la carga."
+    },
+    {
+      "path": "configurator/obsidian-carbon-front.webp",
+      "url": "/assets/chronos/configurator/obsidian-carbon-front.webp",
+      "format": "webp",
+      "bytes": 28440,
+      "sha256": "1382f905896290221efb8733dc0c5d561739269c46a8f0bef2971aa21908a10d",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 900,
+      "height": 1080,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "fallback": "product/front.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Selección explícita. Mantener la imagen anterior durante la carga."
+    },
+    {
+      "path": "configurator/obsidian-umber-back.webp",
+      "url": "/assets/chronos/configurator/obsidian-umber-back.webp",
+      "format": "webp",
+      "bytes": 26016,
+      "sha256": "1e539c7b7c4fbc5c7cc9fd6393cd6101358ba4ae3dd0fa5f1e70c7f77cfe6d78",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 900,
+      "height": 1080,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "fallback": "product/rear.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Selección explícita. Mantener la imagen anterior durante la carga."
+    },
+    {
+      "path": "configurator/obsidian-umber-front.webp",
+      "url": "/assets/chronos/configurator/obsidian-umber-front.webp",
+      "format": "webp",
+      "bytes": 29646,
+      "sha256": "6cc2e4ec9d21f70aa3b5ea41889927230ec5028c4a89ece4af6319a0bf2a4a47",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 900,
+      "height": 1080,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "fallback": "product/front.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Selección explícita. Mantener la imagen anterior durante la carga."
+    },
+    {
+      "path": "configurator/titanium-carbon-back.webp",
+      "url": "/assets/chronos/configurator/titanium-carbon-back.webp",
+      "format": "webp",
+      "bytes": 24760,
+      "sha256": "ba7a318d8e1f096d074e200e065d7ab5cf8b9a6bbdd5f562e919b5695c69f930",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 900,
+      "height": 1080,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "fallback": "product/rear.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Selección explícita. Mantener la imagen anterior durante la carga."
+    },
+    {
+      "path": "configurator/titanium-carbon-front.webp",
+      "url": "/assets/chronos/configurator/titanium-carbon-front.webp",
+      "format": "webp",
+      "bytes": 28044,
+      "sha256": "72ee305de08fe1321d957ba2a0a260f65ebfabf7c7e18dbb31a017c5c92ab6ef",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 900,
+      "height": 1080,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "fallback": "product/front.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Selección explícita. Mantener la imagen anterior durante la carga."
+    },
+    {
+      "path": "configurator/titanium-umber-back.webp",
+      "url": "/assets/chronos/configurator/titanium-umber-back.webp",
+      "format": "webp",
+      "bytes": 26000,
+      "sha256": "72614f076c212b514c75cfdbb68e4a7768e833a36e8035eac4bbf98a5fc8097c",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 900,
+      "height": 1080,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "fallback": "product/rear.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Selección explícita. Mantener la imagen anterior durante la carga."
+    },
+    {
+      "path": "configurator/titanium-umber-front.webp",
+      "url": "/assets/chronos/configurator/titanium-umber-front.webp",
+      "format": "webp",
+      "bytes": 29556,
+      "sha256": "7921db1050037550601b70029298e812374adbc7e5fbc170acbd7b78179c1235",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 900,
+      "height": 1080,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "fallback": "product/front.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Selección explícita. Mantener la imagen anterior durante la carga."
+    },
+    {
+      "path": "engineering/assembly-plate.webp",
+      "url": "/assets/chronos/engineering/assembly-plate.webp",
+      "format": "webp",
+      "bytes": 85014,
+      "sha256": "dd433d9d2da5faf20191492fb824d25e5709a5e583c1258f6d3bb588e946985f",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 1740,
+      "height": 1310,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "fallback": "engineering/layers.webp",
+      "provenance": "Gráfico original del expediente ÉON 01.",
+      "integration": "Lámina rasterizada, mantener proporción y ofrecer descripción textual."
+    },
+    {
+      "path": "engineering/c01-diagram.svg",
+      "url": "/assets/chronos/engineering/c01-diagram.svg",
+      "format": "svg",
+      "bytes": 14691,
+      "sha256": "07c1693c63f651926825fcd366b6dbc81fe21cf1f82660c9ea556abf74321e33",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 1440,
+      "height": 930,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "fallback": "engineering/assembly-plate.webp",
+      "provenance": "Gráfico original del expediente ÉON 01.",
+      "integration": "Vector autocontenido. Conservar viewBox y alternativa textual."
+    },
+    {
+      "path": "engineering/layers.webp",
+      "url": "/assets/chronos/engineering/layers.webp",
+      "format": "webp",
+      "bytes": 54832,
+      "sha256": "d3b3d83e1e22c3c2fe39b7d6574af4c342d18f71ecd3ee0d13cc24ad129c52b7",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 1680,
+      "height": 1000,
+      "focalPoint": [
+        0.47,
+        0.45
+      ],
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Imagen sRGB, mantener proporción y encuadre."
+    },
+    {
+      "path": "hero/dial-detail.webp",
+      "url": "/assets/chronos/hero/dial-detail.webp",
+      "format": "webp",
+      "bytes": 121230,
+      "sha256": "be08b1bc4be5e0b03ad391b9a4e0328ed5bbb2c7ff4346451edf5b561e36d6c3",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 1500,
+      "height": 960,
+      "focalPoint": [
+        0.52,
+        0.5
+      ],
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Imagen sRGB, mantener proporción y encuadre."
+    },
+    {
+      "path": "hero/final-desktop-compact.webp",
+      "url": "/assets/chronos/hero/final-desktop-compact.webp",
+      "format": "webp",
+      "bytes": 17818,
+      "sha256": "d82b7aa4bee96ab98a733efab07b9b64fc6afd41c16545f6a2fe71f4e27fac42",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.704,
+        0.535
+      ],
+      "mobile": "mobile/final-portrait-compact.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Imagen sRGB, mantener proporción y encuadre."
+    },
+    {
+      "path": "hero/final-desktop.webp",
+      "url": "/assets/chronos/hero/final-desktop.webp",
+      "format": "webp",
+      "bytes": 73580,
+      "sha256": "4acd6e3acfe8239a3d9637439f26fc665af6fe1adb697c01729f57e38060e465",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 1920,
+      "height": 1080,
+      "focalPoint": [
+        0.704,
+        0.535
+      ],
+      "mobile": "mobile/final-portrait.webp",
+      "fallback": "hero/final-desktop-compact.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Imagen sRGB, mantener proporción y encuadre."
+    },
+    {
+      "path": "hero/origin-desktop-compact.webp",
+      "url": "/assets/chronos/hero/origin-desktop-compact.webp",
+      "format": "webp",
+      "bytes": 20460,
+      "sha256": "b70bbfbb61b7105410fadc966e5c2cef771557f3784934b27dfce33613605836",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.702,
+        0.535
+      ],
+      "mobile": "mobile/origin-portrait-compact.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Imagen sRGB, mantener proporción y encuadre."
+    },
+    {
+      "path": "hero/origin-desktop.webp",
+      "url": "/assets/chronos/hero/origin-desktop.webp",
+      "format": "webp",
+      "bytes": 86128,
+      "sha256": "0b14f084f7fa4aaf6269c216c0cb426728a8c85e6636f47280c4cdb0c4b8de44",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 1920,
+      "height": 1080,
+      "focalPoint": [
+        0.702,
+        0.535
+      ],
+      "mobile": "mobile/origin-portrait.webp",
+      "fallback": "hero/origin-desktop-compact.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Imagen sRGB, mantener proporción y encuadre."
+    },
+    {
+      "path": "hero/origin-silhouette.webp",
+      "url": "/assets/chronos/hero/origin-silhouette.webp",
+      "format": "webp",
+      "bytes": 28656,
+      "sha256": "569e940900e8551ae0e5a3a70c1b37b49e097f3d3fa3c5cc6f75d1105252d367",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 1440,
+      "height": 810,
+      "focalPoint": [
+        0.702,
+        0.535
+      ],
+      "fallback": "hero/origin-desktop.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Imagen sRGB, mantener proporción y encuadre."
+    },
+    {
+      "path": "materials/bezel-and-sapphire.webp",
+      "url": "/assets/chronos/materials/bezel-and-sapphire.webp",
+      "format": "webp",
+      "bytes": 70646,
+      "sha256": "b1c3308992c2a91c5da0afb82a38c08cd930ea5485a74ebfbffa3187dd01f45c",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 1500,
+      "height": 950,
+      "focalPoint": [
+        0.5,
+        0.54
+      ],
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Imagen sRGB, mantener proporción y encuadre."
+    },
+    {
+      "path": "materials/buckle.webp",
+      "url": "/assets/chronos/materials/buckle.webp",
+      "format": "webp",
+      "bytes": 46452,
+      "sha256": "25e2bb116a6e50acbeb148106081bd78e5ea90c10b0f8f4bf9133f9ce69e9475",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 1400,
+      "height": 900,
+      "focalPoint": [
+        0.5,
+        0.54
+      ],
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Imagen sRGB, mantener proporción y encuadre."
+    },
+    {
+      "path": "materials/crown-titanium.webp",
+      "url": "/assets/chronos/materials/crown-titanium.webp",
+      "format": "webp",
+      "bytes": 107238,
+      "sha256": "41541a31940be9ca97ee1b729d3e32139986d698449df39603d0cebe7726c7a3",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 1500,
+      "height": 950,
+      "focalPoint": [
+        0.63,
+        0.56
+      ],
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Imagen sRGB, mantener proporción y encuadre."
+    },
+    {
+      "path": "materials/lances.webp",
+      "url": "/assets/chronos/materials/lances.webp",
+      "format": "webp",
+      "bytes": 64868,
+      "sha256": "06f25b25a400d4b87a17bb9316f782c9bc74326d66754c70a9882f1faffa620d",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 1500,
+      "height": 950,
+      "focalPoint": [
+        0.51,
+        0.53
+      ],
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Imagen sRGB, mantener proporción y encuadre."
+    },
+    {
+      "path": "materials/strap-and-lug.webp",
+      "url": "/assets/chronos/materials/strap-and-lug.webp",
+      "format": "webp",
+      "bytes": 87326,
+      "sha256": "9d9cadcab11c1c21dcdbb1554e29122a37c17d55bf6cee45c321f473f7d75529",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 1500,
+      "height": 950,
+      "focalPoint": [
+        0.49,
+        0.54
+      ],
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Imagen sRGB, mantener proporción y encuadre."
+    },
+    {
+      "path": "mobile/final-portrait-compact.webp",
+      "url": "/assets/chronos/mobile/final-portrait-compact.webp",
+      "format": "webp",
+      "bytes": 20018,
+      "sha256": "e7c8e13e646fa7fffe2e8c5ca19cd6ddbfdddf7209da07469e16ed08d18e147a",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 540,
+      "height": 720,
+      "focalPoint": [
+        0.51,
+        0.6
+      ],
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Imagen sRGB, mantener proporción y encuadre."
+    },
+    {
+      "path": "mobile/final-portrait.webp",
+      "url": "/assets/chronos/mobile/final-portrait.webp",
+      "format": "webp",
+      "bytes": 62172,
+      "sha256": "b7c53c28137bf65ad3a2cc0781ef4f49fd1cb5e5fd4f1466e20dac0087c682b3",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 900,
+      "height": 1200,
+      "focalPoint": [
+        0.51,
+        0.6
+      ],
+      "fallback": "mobile/final-portrait-compact.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Imagen sRGB, mantener proporción y encuadre."
+    },
+    {
+      "path": "mobile/origin-portrait-compact.webp",
+      "url": "/assets/chronos/mobile/origin-portrait-compact.webp",
+      "format": "webp",
+      "bytes": 22480,
+      "sha256": "f9680e8d9bc6cc7ee90244cdca936c300dba4e7401ec3b5337ebc062c0ebb612",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 540,
+      "height": 720,
+      "focalPoint": [
+        0.53,
+        0.59
+      ],
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Imagen sRGB, mantener proporción y encuadre."
+    },
+    {
+      "path": "mobile/origin-portrait.webp",
+      "url": "/assets/chronos/mobile/origin-portrait.webp",
+      "format": "webp",
+      "bytes": 70372,
+      "sha256": "e8ca5837797ca512982f411f8603b6a588305e779c554996d2dbeb0c8da0d757",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 900,
+      "height": 1200,
+      "focalPoint": [
+        0.53,
+        0.59
+      ],
+      "fallback": "mobile/origin-portrait-compact.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Imagen sRGB, mantener proporción y encuadre."
+    },
+    {
+      "path": "movement/heart-macro.webp",
+      "url": "/assets/chronos/movement/heart-macro.webp",
+      "format": "webp",
+      "bytes": 157052,
+      "sha256": "75c773cac3c96636043b0cf06977347d2a2df127de2c0ed1d1bfa55611b774f8",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 1600,
+      "height": 1000,
+      "focalPoint": [
+        0.52,
+        0.51
+      ],
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Imagen sRGB, mantener proporción y encuadre."
+    },
+    {
+      "path": "movement/rear-bridges.webp",
+      "url": "/assets/chronos/movement/rear-bridges.webp",
+      "format": "webp",
+      "bytes": 91744,
+      "sha256": "daf3d93375b437db23dd15c6b1d49e1ea16befc66f2fa5c18b8eb69af06e157f",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 1440,
+      "height": 920,
+      "focalPoint": [
+        0.51,
+        0.5
+      ],
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Imagen sRGB, mantener proporción y encuadre."
+    },
+    {
+      "path": "movement/regulator.webp",
+      "url": "/assets/chronos/movement/regulator.webp",
+      "format": "webp",
+      "bytes": 132050,
+      "sha256": "233a69f1bd54fd447224cd0e4c3d3d94ff293e15c833a73de86683e7765c004f",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 1440,
+      "height": 920,
+      "focalPoint": [
+        0.52,
+        0.52
+      ],
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Imagen sRGB, mantener proporción y encuadre."
+    },
+    {
+      "path": "movement/train.webp",
+      "url": "/assets/chronos/movement/train.webp",
+      "format": "webp",
+      "bytes": 120042,
+      "sha256": "6d7f2e8d69c79c68eb6bde51f9eec1ece60138f4befc0dc765e6db5bfc1d0b66",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 1440,
+      "height": 920,
+      "focalPoint": [
+        0.53,
+        0.53
+      ],
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Imagen sRGB, mantener proporción y encuadre."
+    },
+    {
+      "path": "product/chronos-emblem.svg",
+      "url": "/assets/chronos/product/chronos-emblem.svg",
+      "format": "svg",
+      "bytes": 521,
+      "sha256": "3acbad21bc2e0cc3b743db7d99c7cda6c9a793b5ae9deef2f687eb5a9f3d7c9b",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 94,
+      "height": 74,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "fallback": "Texto CHRONOS o emblema omitido si es ornamental",
+      "provenance": "Gráfico original del expediente ÉON 01.",
+      "integration": "Vector autocontenido. Conservar viewBox y alternativa textual."
+    },
+    {
+      "path": "product/chronos-wordmark.svg",
+      "url": "/assets/chronos/product/chronos-wordmark.svg",
+      "format": "svg",
+      "bytes": 1233,
+      "sha256": "134cf994e76da1d37e44d843d7f3db54eb68af9d5e39e24810aa2aced1457fab",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 350,
+      "height": 76,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "fallback": "Texto CHRONOS o emblema omitido si es ornamental",
+      "provenance": "Gráfico original del expediente ÉON 01.",
+      "integration": "Vector autocontenido. Conservar viewBox y alternativa textual."
+    },
+    {
+      "path": "product/crown.webp",
+      "url": "/assets/chronos/product/crown.webp",
+      "format": "webp",
+      "bytes": 57310,
+      "sha256": "3ebe492778703526eaff858a66863e8c0f4d3a07ea138c95a228c6a17b4e92ca",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 1080,
+      "height": 850,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Imagen sRGB, mantener proporción y encuadre."
+    },
+    {
+      "path": "product/eon-01.glb",
+      "url": "/assets/chronos/product/eon-01.glb",
+      "format": "glb",
+      "bytes": 5439704,
+      "sha256": "09d1c6258ed766aa4429f694e811737c634dd0a5996d99ce9ad132f25ab3868c",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "triangles": 204744,
+      "vertices": 208608,
+      "drawPrimitives": 44,
+      "groups": [
+        "case",
+        "strap",
+        "movement",
+        "dial",
+        "hands",
+        "crystal"
+      ],
+      "variants": [
+        "obsidian-carbon",
+        "obsidian-umber",
+        "titanium-carbon",
+        "titanium-umber",
+        "champagne-carbon",
+        "champagne-umber"
+      ],
+      "fallback": "product/quarter.webp",
+      "focalPoint": [
+        0,
+        0,
+        0
+      ],
+      "provenance": "Geometría y materiales originales exportados desde model.py.",
+      "integration": "GLB estático con materiales editables. Cargar bajo demanda con ambiente de estudio."
+    },
+    {
+      "path": "product/front.webp",
+      "url": "/assets/chronos/product/front.webp",
+      "format": "webp",
+      "bytes": 88080,
+      "sha256": "da9a8de3dd262f59c29904512de76d54582fe4cccd1e536bdcdbdae2592ccfdf",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 900,
+      "height": 1120,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Imagen sRGB, mantener proporción y encuadre."
+    },
+    {
+      "path": "product/master-views.webp",
+      "url": "/assets/chronos/product/master-views.webp",
+      "format": "webp",
+      "bytes": 145984,
+      "sha256": "c5a8760fdb9f3b8a21fc651d91511590dc12877a9209265b887c1373bc45efb6",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 1596,
+      "height": 1086,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "provenance": "Gráfico original del expediente ÉON 01.",
+      "integration": "Lámina rasterizada, mantener proporción y ofrecer descripción textual."
+    },
+    {
+      "path": "product/profile.webp",
+      "url": "/assets/chronos/product/profile.webp",
+      "format": "webp",
+      "bytes": 16170,
+      "sha256": "be45783b842baeec28142b99ea0b1a657cd6d1bfb3b7e1fbe700d7c013899d01",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 900,
+      "height": 1120,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Imagen sRGB, mantener proporción y encuadre."
+    },
+    {
+      "path": "product/quarter.webp",
+      "url": "/assets/chronos/product/quarter.webp",
+      "format": "webp",
+      "bytes": 91676,
+      "sha256": "72cb7a6c06eba26b22d4f5d8b6534076d16e50387e801afafdd8efe69adea287",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 900,
+      "height": 1120,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Imagen sRGB, mantener proporción y encuadre."
+    },
+    {
+      "path": "product/rear.webp",
+      "url": "/assets/chronos/product/rear.webp",
+      "format": "webp",
+      "bytes": 77728,
+      "sha256": "2ced572f663927d1e565af2bbd404b61d34139c8ea4ce6c2ac5a86bec621fe22",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 900,
+      "height": 1120,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Imagen sRGB, mantener proporción y encuadre."
+    },
+    {
+      "path": "product/regulator.webp",
+      "url": "/assets/chronos/product/regulator.webp",
+      "format": "webp",
+      "bytes": 95808,
+      "sha256": "9b17d6fe4b488024d235bd168c33d7f9b0bd9da416e445136421ed9cad01c49b",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 1080,
+      "height": 850,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Imagen sRGB, mantener proporción y encuadre."
+    },
+    {
+      "path": "sequences/craft/00.webp",
+      "url": "/assets/chronos/sequences/craft/00.webp",
+      "format": "webp",
+      "bytes": 32088,
+      "sha256": "84d21df86625b16cf0e19151ed04310bd4d85d2e2379b4f96ab53ec68f8ca5c3",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "craft",
+      "sourceFrame": 0,
+      "timeSeconds": 0.0,
+      "fallback": "materials/crown-titanium.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/craft/01.webp",
+      "url": "/assets/chronos/sequences/craft/01.webp",
+      "format": "webp",
+      "bytes": 32696,
+      "sha256": "2bca29255a40cedbafde2042188049c8e944c28a983b8ce64eab155ab0ac7146",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "craft",
+      "sourceFrame": 6,
+      "timeSeconds": 0.25,
+      "fallback": "materials/crown-titanium.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/craft/02.webp",
+      "url": "/assets/chronos/sequences/craft/02.webp",
+      "format": "webp",
+      "bytes": 34074,
+      "sha256": "e66e78accb7011aa0e92a73bde0950158357c618b792a3bf4037ddda423c2189",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "craft",
+      "sourceFrame": 12,
+      "timeSeconds": 0.5,
+      "fallback": "materials/crown-titanium.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/craft/03.webp",
+      "url": "/assets/chronos/sequences/craft/03.webp",
+      "format": "webp",
+      "bytes": 36414,
+      "sha256": "b1ff59dd32c748b74aa9165834f6b1e420f8ba5ae48735be863c88be04ffbdf0",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "craft",
+      "sourceFrame": 18,
+      "timeSeconds": 0.75,
+      "fallback": "materials/crown-titanium.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/craft/04.webp",
+      "url": "/assets/chronos/sequences/craft/04.webp",
+      "format": "webp",
+      "bytes": 39850,
+      "sha256": "7ed1c4eac9687f5946f3d793b4e5d0cae56568b5484e7758c87f041513adee99",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "craft",
+      "sourceFrame": 24,
+      "timeSeconds": 1.0,
+      "fallback": "materials/crown-titanium.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/craft/05.webp",
+      "url": "/assets/chronos/sequences/craft/05.webp",
+      "format": "webp",
+      "bytes": 40176,
+      "sha256": "f248f3fe0abf51d9e12957fe1a4f168dbc7cbb541c0c15297b228841bcf36559",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "craft",
+      "sourceFrame": 30,
+      "timeSeconds": 1.25,
+      "fallback": "materials/crown-titanium.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/craft/06.webp",
+      "url": "/assets/chronos/sequences/craft/06.webp",
+      "format": "webp",
+      "bytes": 41370,
+      "sha256": "457d606178ba7a50fbc0c6168549b589f5cf2310156774e1e21c57c52d686194",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "craft",
+      "sourceFrame": 36,
+      "timeSeconds": 1.5,
+      "fallback": "materials/crown-titanium.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/craft/07.webp",
+      "url": "/assets/chronos/sequences/craft/07.webp",
+      "format": "webp",
+      "bytes": 40888,
+      "sha256": "37c7563829f3ea53beca14aa67d09fbf94f3461f37043bb0b10e3c733532db08",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "craft",
+      "sourceFrame": 42,
+      "timeSeconds": 1.75,
+      "fallback": "materials/crown-titanium.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/craft/08.webp",
+      "url": "/assets/chronos/sequences/craft/08.webp",
+      "format": "webp",
+      "bytes": 41114,
+      "sha256": "de611ea4d458c356ae13d69cbde7c0557d83c7f6a9017cf5465be67f684a59e3",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "craft",
+      "sourceFrame": 48,
+      "timeSeconds": 2.0,
+      "fallback": "materials/crown-titanium.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/craft/09.webp",
+      "url": "/assets/chronos/sequences/craft/09.webp",
+      "format": "webp",
+      "bytes": 40606,
+      "sha256": "2228dbb86708082e7a929c1952dfa5b3317a97296a2a732500116562b22ead9d",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "craft",
+      "sourceFrame": 54,
+      "timeSeconds": 2.25,
+      "fallback": "materials/crown-titanium.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/craft/10.webp",
+      "url": "/assets/chronos/sequences/craft/10.webp",
+      "format": "webp",
+      "bytes": 40970,
+      "sha256": "ddbc8c5eda035bb9405ecf199692ae3a6ceb96a388591ee479a3c12c30410720",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "craft",
+      "sourceFrame": 59,
+      "timeSeconds": 2.4583,
+      "fallback": "materials/crown-titanium.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/final/00.webp",
+      "url": "/assets/chronos/sequences/final/00.webp",
+      "format": "webp",
+      "bytes": 17238,
+      "sha256": "7cbe5a92d9c1f9659a4e9c7ec38bd57ccd601f33b165fb3f7ba268a452d6158a",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "final",
+      "sourceFrame": 0,
+      "timeSeconds": 0.0,
+      "fallback": "hero/final-desktop.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/final/01.webp",
+      "url": "/assets/chronos/sequences/final/01.webp",
+      "format": "webp",
+      "bytes": 17414,
+      "sha256": "e55bbcad48c6caf855ad154423f6fcbc534ebc0fc458eff7e327faddacfa4fe4",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "final",
+      "sourceFrame": 6,
+      "timeSeconds": 0.25,
+      "fallback": "hero/final-desktop.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/final/02.webp",
+      "url": "/assets/chronos/sequences/final/02.webp",
+      "format": "webp",
+      "bytes": 17966,
+      "sha256": "98591666278c04dd2ee32549e7a64d171a234dade3dd8e3747c349828d32e373",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "final",
+      "sourceFrame": 12,
+      "timeSeconds": 0.5,
+      "fallback": "hero/final-desktop.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/final/03.webp",
+      "url": "/assets/chronos/sequences/final/03.webp",
+      "format": "webp",
+      "bytes": 18256,
+      "sha256": "d1c1bd60fea7b37cf53824e0aa898f2e0a91fa00ca25bea26c1ac815b8e58dda",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "final",
+      "sourceFrame": 18,
+      "timeSeconds": 0.75,
+      "fallback": "hero/final-desktop.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/final/04.webp",
+      "url": "/assets/chronos/sequences/final/04.webp",
+      "format": "webp",
+      "bytes": 19238,
+      "sha256": "d492253005153ba1afd57cb8830e930ec55918e49c06613ff8a484e42ea12ccc",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "final",
+      "sourceFrame": 24,
+      "timeSeconds": 1.0,
+      "fallback": "hero/final-desktop.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/final/05.webp",
+      "url": "/assets/chronos/sequences/final/05.webp",
+      "format": "webp",
+      "bytes": 19904,
+      "sha256": "9b6ab5794b58c206c10e6eb84765179078513e570f5dcc4764551ba796c271e2",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "final",
+      "sourceFrame": 30,
+      "timeSeconds": 1.25,
+      "fallback": "hero/final-desktop.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/final/06.webp",
+      "url": "/assets/chronos/sequences/final/06.webp",
+      "format": "webp",
+      "bytes": 20490,
+      "sha256": "e00800ce50192a879fd240dbf6fbc9bdc63bb8a7615ad798b3e41e2b920369e6",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "final",
+      "sourceFrame": 36,
+      "timeSeconds": 1.5,
+      "fallback": "hero/final-desktop.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/final/07.webp",
+      "url": "/assets/chronos/sequences/final/07.webp",
+      "format": "webp",
+      "bytes": 20704,
+      "sha256": "f5dab9d9e648fb85c38116c1524d22fb78994054b64598c37cd6898e178d1d8f",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "final",
+      "sourceFrame": 42,
+      "timeSeconds": 1.75,
+      "fallback": "hero/final-desktop.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/final/08.webp",
+      "url": "/assets/chronos/sequences/final/08.webp",
+      "format": "webp",
+      "bytes": 20874,
+      "sha256": "5687df19d7fb42edfd733bd2b563fc47dbc3448d4a6b8ab0100f1c02319faddb",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "final",
+      "sourceFrame": 48,
+      "timeSeconds": 2.0,
+      "fallback": "hero/final-desktop.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/final/09.webp",
+      "url": "/assets/chronos/sequences/final/09.webp",
+      "format": "webp",
+      "bytes": 21026,
+      "sha256": "6ef48af07bbf7189db5f9ce90c60c97f5595681fce5f34ecfb73354878358298",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "final",
+      "sourceFrame": 54,
+      "timeSeconds": 2.25,
+      "fallback": "hero/final-desktop.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/final/10.webp",
+      "url": "/assets/chronos/sequences/final/10.webp",
+      "format": "webp",
+      "bytes": 21078,
+      "sha256": "b60f8fdde25b4eb49d1e379252100af36b0277369b2e9f6ede8ead3d539bf34d",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "final",
+      "sourceFrame": 60,
+      "timeSeconds": 2.5,
+      "fallback": "hero/final-desktop.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/final/11.webp",
+      "url": "/assets/chronos/sequences/final/11.webp",
+      "format": "webp",
+      "bytes": 21062,
+      "sha256": "6f4d4ce14b48246c05e4e00de28a6e5b6c0a53d67453f962481b1605be40597f",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "final",
+      "sourceFrame": 66,
+      "timeSeconds": 2.75,
+      "fallback": "hero/final-desktop.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/final/12.webp",
+      "url": "/assets/chronos/sequences/final/12.webp",
+      "format": "webp",
+      "bytes": 21244,
+      "sha256": "2985b9034f145ba4ac5671a023ee3ba73bdebce350a203b8a56992795344689b",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "final",
+      "sourceFrame": 72,
+      "timeSeconds": 3.0,
+      "fallback": "hero/final-desktop.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/final/13.webp",
+      "url": "/assets/chronos/sequences/final/13.webp",
+      "format": "webp",
+      "bytes": 21308,
+      "sha256": "d3b87229419fe04ff2dae491abdc2894fd777f84b78776c7a771191c66e7c993",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "final",
+      "sourceFrame": 77,
+      "timeSeconds": 3.2083,
+      "fallback": "hero/final-desktop.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/heart/00.webp",
+      "url": "/assets/chronos/sequences/heart/00.webp",
+      "format": "webp",
+      "bytes": 58954,
+      "sha256": "246f8ce98d9fc3acf47a592effeff448b78f5de4b6aa6c5162db3649a3823f9a",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "heart",
+      "sourceFrame": 0,
+      "timeSeconds": 0.0,
+      "fallback": "movement/heart-macro.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/heart/01.webp",
+      "url": "/assets/chronos/sequences/heart/01.webp",
+      "format": "webp",
+      "bytes": 58716,
+      "sha256": "00bc910c4ee2c9fd0340ff89305c4218621b61a3e5626aa4f468fa04d51ab4a5",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "heart",
+      "sourceFrame": 6,
+      "timeSeconds": 0.25,
+      "fallback": "movement/heart-macro.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/heart/02.webp",
+      "url": "/assets/chronos/sequences/heart/02.webp",
+      "format": "webp",
+      "bytes": 58064,
+      "sha256": "bb56e0efaf5c27da573a4b8d647931dc02ecbff77d721bf22b8f735b6050c4ec",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "heart",
+      "sourceFrame": 12,
+      "timeSeconds": 0.5,
+      "fallback": "movement/heart-macro.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/heart/03.webp",
+      "url": "/assets/chronos/sequences/heart/03.webp",
+      "format": "webp",
+      "bytes": 58474,
+      "sha256": "70b0af5f381b9983487e57bbb43ded257394d867533535ae5ea53c32ac3f9ade",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "heart",
+      "sourceFrame": 18,
+      "timeSeconds": 0.75,
+      "fallback": "movement/heart-macro.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/heart/04.webp",
+      "url": "/assets/chronos/sequences/heart/04.webp",
+      "format": "webp",
+      "bytes": 57190,
+      "sha256": "cf407610bdbeae1f3377283e2af0fcbf14c97582191f234cdd53e14bb93d0e28",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "heart",
+      "sourceFrame": 24,
+      "timeSeconds": 1.0,
+      "fallback": "movement/heart-macro.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/heart/05.webp",
+      "url": "/assets/chronos/sequences/heart/05.webp",
+      "format": "webp",
+      "bytes": 56820,
+      "sha256": "dcf5a5a34618370190c417d39e4869178a9195c07fe0f8f7b0714674c7ffb4a0",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "heart",
+      "sourceFrame": 30,
+      "timeSeconds": 1.25,
+      "fallback": "movement/heart-macro.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/heart/06.webp",
+      "url": "/assets/chronos/sequences/heart/06.webp",
+      "format": "webp",
+      "bytes": 56402,
+      "sha256": "00cd579b780013a0feead79c579937bbd0543d6b480e94615572a9a02b94e949",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "heart",
+      "sourceFrame": 36,
+      "timeSeconds": 1.5,
+      "fallback": "movement/heart-macro.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/heart/07.webp",
+      "url": "/assets/chronos/sequences/heart/07.webp",
+      "format": "webp",
+      "bytes": 56434,
+      "sha256": "7bb85dc4d5a94d0d9ddfb24597495c914205e20a66ecda1c1800e327504f586d",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "heart",
+      "sourceFrame": 42,
+      "timeSeconds": 1.75,
+      "fallback": "movement/heart-macro.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/heart/08.webp",
+      "url": "/assets/chronos/sequences/heart/08.webp",
+      "format": "webp",
+      "bytes": 56466,
+      "sha256": "1408a8e1f6e3e04833c390b27d1a9f2bddcf2dd9e178557e56402e73e7497621",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "heart",
+      "sourceFrame": 48,
+      "timeSeconds": 2.0,
+      "fallback": "movement/heart-macro.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/heart/09.webp",
+      "url": "/assets/chronos/sequences/heart/09.webp",
+      "format": "webp",
+      "bytes": 57738,
+      "sha256": "f9333b3e2d06641816aba356ab82db8e979454b4adc8f4b8bb717fa867c868f5",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "heart",
+      "sourceFrame": 54,
+      "timeSeconds": 2.25,
+      "fallback": "movement/heart-macro.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/heart/10.webp",
+      "url": "/assets/chronos/sequences/heart/10.webp",
+      "format": "webp",
+      "bytes": 56518,
+      "sha256": "95e581a15daec443992d1b8ca1adec23d5273ab5e54accb956547982254410dc",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "heart",
+      "sourceFrame": 60,
+      "timeSeconds": 2.5,
+      "fallback": "movement/heart-macro.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/heart/11.webp",
+      "url": "/assets/chronos/sequences/heart/11.webp",
+      "format": "webp",
+      "bytes": 56940,
+      "sha256": "4553125aef62d4caa4038e4ddbdb9d070a01ede6f31477a805ab7b235112dee0",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "heart",
+      "sourceFrame": 63,
+      "timeSeconds": 2.625,
+      "fallback": "movement/heart-macro.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/layers/00.webp",
+      "url": "/assets/chronos/sequences/layers/00.webp",
+      "format": "webp",
+      "bytes": 18562,
+      "sha256": "5b601fa5ada4ef12624e94c10c96e9edd43f081a2e693b5b1817c20bafe35737",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "layers",
+      "sourceFrame": 0,
+      "timeSeconds": 0.0,
+      "fallback": "engineering/layers.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/layers/01.webp",
+      "url": "/assets/chronos/sequences/layers/01.webp",
+      "format": "webp",
+      "bytes": 18430,
+      "sha256": "75fc15e49bf5c244226ea8c01368117d0475e9c39d18ddae214cf348f0c1d1c6",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "layers",
+      "sourceFrame": 4,
+      "timeSeconds": 0.1667,
+      "fallback": "engineering/layers.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/layers/02.webp",
+      "url": "/assets/chronos/sequences/layers/02.webp",
+      "format": "webp",
+      "bytes": 18246,
+      "sha256": "38a76762ab1fa3e0a248665d6fc4b968a3d152650946eec58f813d726d9fec34",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "layers",
+      "sourceFrame": 8,
+      "timeSeconds": 0.3333,
+      "fallback": "engineering/layers.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/layers/03.webp",
+      "url": "/assets/chronos/sequences/layers/03.webp",
+      "format": "webp",
+      "bytes": 18458,
+      "sha256": "b83a662eb390484bc3f81445019b2ac669a3c7a4c45faa7f38dc062059861f19",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "layers",
+      "sourceFrame": 12,
+      "timeSeconds": 0.5,
+      "fallback": "engineering/layers.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/layers/04.webp",
+      "url": "/assets/chronos/sequences/layers/04.webp",
+      "format": "webp",
+      "bytes": 18826,
+      "sha256": "7d896e790a5071a86825d9b2c93b9d178361c9439a0e1e5b6689fa5d0e42a6eb",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "layers",
+      "sourceFrame": 16,
+      "timeSeconds": 0.6667,
+      "fallback": "engineering/layers.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/layers/05.webp",
+      "url": "/assets/chronos/sequences/layers/05.webp",
+      "format": "webp",
+      "bytes": 19170,
+      "sha256": "db5a57ade44a1f163facb5b626b74a7f1ebccf81f270e8c7c0336efaada72f8b",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "layers",
+      "sourceFrame": 20,
+      "timeSeconds": 0.8333,
+      "fallback": "engineering/layers.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/layers/06.webp",
+      "url": "/assets/chronos/sequences/layers/06.webp",
+      "format": "webp",
+      "bytes": 19020,
+      "sha256": "0a9568bb51172817417932ed6f2213877192ae85ee01eee8db419511288f6fc1",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "layers",
+      "sourceFrame": 24,
+      "timeSeconds": 1.0,
+      "fallback": "engineering/layers.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/layers/07.webp",
+      "url": "/assets/chronos/sequences/layers/07.webp",
+      "format": "webp",
+      "bytes": 19066,
+      "sha256": "b8a249b322d8a35f080826393abbdfa87f00128645859f7beaaef213d199fd5d",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "layers",
+      "sourceFrame": 28,
+      "timeSeconds": 1.1667,
+      "fallback": "engineering/layers.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/layers/08.webp",
+      "url": "/assets/chronos/sequences/layers/08.webp",
+      "format": "webp",
+      "bytes": 19094,
+      "sha256": "59cdeeeeab31daf0ee8ffe5bd5d477500150a771f2a7e516712ea1140b99dbff",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "layers",
+      "sourceFrame": 32,
+      "timeSeconds": 1.3333,
+      "fallback": "engineering/layers.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/layers/09.webp",
+      "url": "/assets/chronos/sequences/layers/09.webp",
+      "format": "webp",
+      "bytes": 19124,
+      "sha256": "9db510ff756f6bac45a192717b99ac8a4e91e473a2b0f765b8d341adf335a745",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "layers",
+      "sourceFrame": 36,
+      "timeSeconds": 1.5,
+      "fallback": "engineering/layers.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/layers/10.webp",
+      "url": "/assets/chronos/sequences/layers/10.webp",
+      "format": "webp",
+      "bytes": 18790,
+      "sha256": "e9d16b6c2eb08b9a22aad1220547c73565b615ec26b8069fc8137b9f7db04317",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "layers",
+      "sourceFrame": 40,
+      "timeSeconds": 1.6667,
+      "fallback": "engineering/layers.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/layers/11.webp",
+      "url": "/assets/chronos/sequences/layers/11.webp",
+      "format": "webp",
+      "bytes": 18842,
+      "sha256": "afab3dcafacb70be682cedd73e8dd638d5bd54aaafb2e8a8c47de76d081f6d87",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "layers",
+      "sourceFrame": 44,
+      "timeSeconds": 1.8333,
+      "fallback": "engineering/layers.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/layers/12.webp",
+      "url": "/assets/chronos/sequences/layers/12.webp",
+      "format": "webp",
+      "bytes": 18432,
+      "sha256": "0f25d9825ebcf98d1ea1824a4b8708a0cd15200196a055d5a7fb7bd1d6631b7b",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "layers",
+      "sourceFrame": 48,
+      "timeSeconds": 2.0,
+      "fallback": "engineering/layers.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/layers/13.webp",
+      "url": "/assets/chronos/sequences/layers/13.webp",
+      "format": "webp",
+      "bytes": 18518,
+      "sha256": "b7d71da7dbde3dbeceb717828f2bfdefce491d95e2891fe796a8692160141cb7",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "layers",
+      "sourceFrame": 52,
+      "timeSeconds": 2.1667,
+      "fallback": "engineering/layers.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/layers/14.webp",
+      "url": "/assets/chronos/sequences/layers/14.webp",
+      "format": "webp",
+      "bytes": 18368,
+      "sha256": "73469f0d6cbac044dababead66b0c03e3cdb956b4ec8455d10f2a03b32cb6aeb",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "layers",
+      "sourceFrame": 56,
+      "timeSeconds": 2.3333,
+      "fallback": "engineering/layers.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/layers/15.webp",
+      "url": "/assets/chronos/sequences/layers/15.webp",
+      "format": "webp",
+      "bytes": 18094,
+      "sha256": "b2f5887431dd06afb543ef7c3e2e6bfbeafa7b0311522065bbcd1f6cadf49a6b",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "layers",
+      "sourceFrame": 60,
+      "timeSeconds": 2.5,
+      "fallback": "engineering/layers.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/layers/16.webp",
+      "url": "/assets/chronos/sequences/layers/16.webp",
+      "format": "webp",
+      "bytes": 17738,
+      "sha256": "3216612684e773ef84664a77721092fdb21aaa8ebb6191f1b858aaa10eb8dd37",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "layers",
+      "sourceFrame": 64,
+      "timeSeconds": 2.6667,
+      "fallback": "engineering/layers.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/layers/17.webp",
+      "url": "/assets/chronos/sequences/layers/17.webp",
+      "format": "webp",
+      "bytes": 17300,
+      "sha256": "cda269b811920509ff00fc7a26ad44053b38132554ab70753472f39c63cd57b2",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "layers",
+      "sourceFrame": 68,
+      "timeSeconds": 2.8333,
+      "fallback": "engineering/layers.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/layers/18.webp",
+      "url": "/assets/chronos/sequences/layers/18.webp",
+      "format": "webp",
+      "bytes": 17358,
+      "sha256": "e444ed7391e5deefb69cd31c7387deeb1ee2a2bea13afd891933543d36b0bd2b",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "layers",
+      "sourceFrame": 72,
+      "timeSeconds": 3.0,
+      "fallback": "engineering/layers.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/layers/19.webp",
+      "url": "/assets/chronos/sequences/layers/19.webp",
+      "format": "webp",
+      "bytes": 17534,
+      "sha256": "3904a69cb6b69f9bb19505ba741eedbf37bfd2a5792f2584f4fa31a118ec7521",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "layers",
+      "sourceFrame": 75,
+      "timeSeconds": 3.125,
+      "fallback": "engineering/layers.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/origin/00.webp",
+      "url": "/assets/chronos/sequences/origin/00.webp",
+      "format": "webp",
+      "bytes": 11048,
+      "sha256": "eb44a5e9306d89c07d73ddac37cb8432f34371c2c7e1b2c1b49fd84afdbc020d",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "origin",
+      "sourceFrame": 0,
+      "timeSeconds": 0.0,
+      "fallback": "hero/origin-desktop.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/origin/01.webp",
+      "url": "/assets/chronos/sequences/origin/01.webp",
+      "format": "webp",
+      "bytes": 11166,
+      "sha256": "f76116e4edc77cb6135b9a82c19d7da69b72540dfcb7fa4a6bb75c1e1f6fede6",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "origin",
+      "sourceFrame": 6,
+      "timeSeconds": 0.25,
+      "fallback": "hero/origin-desktop.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/origin/02.webp",
+      "url": "/assets/chronos/sequences/origin/02.webp",
+      "format": "webp",
+      "bytes": 11824,
+      "sha256": "f8b1d83767981b020547c6460d6016289023d75137ad7da96b780adaba41e975",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "origin",
+      "sourceFrame": 12,
+      "timeSeconds": 0.5,
+      "fallback": "hero/origin-desktop.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/origin/03.webp",
+      "url": "/assets/chronos/sequences/origin/03.webp",
+      "format": "webp",
+      "bytes": 13590,
+      "sha256": "44c47d875688b6d5536795eecf66de7d123373b093163ea48c29ccd862485c9e",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "origin",
+      "sourceFrame": 18,
+      "timeSeconds": 0.75,
+      "fallback": "hero/origin-desktop.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/origin/04.webp",
+      "url": "/assets/chronos/sequences/origin/04.webp",
+      "format": "webp",
+      "bytes": 15728,
+      "sha256": "a11750f1d477c259a54aa959b51e9964fad7091a67c62114fc29ccd94fcd7e2c",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "origin",
+      "sourceFrame": 24,
+      "timeSeconds": 1.0,
+      "fallback": "hero/origin-desktop.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/origin/05.webp",
+      "url": "/assets/chronos/sequences/origin/05.webp",
+      "format": "webp",
+      "bytes": 17884,
+      "sha256": "68df4fe672d2523f8dac37e92e22af63410c3d27bfdcc1cfd413620974dab0d9",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "origin",
+      "sourceFrame": 30,
+      "timeSeconds": 1.25,
+      "fallback": "hero/origin-desktop.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/origin/06.webp",
+      "url": "/assets/chronos/sequences/origin/06.webp",
+      "format": "webp",
+      "bytes": 19958,
+      "sha256": "5a01a7fffbe240ad1c0026adac284cc61c5d6047f33952bde296eb155755624e",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "origin",
+      "sourceFrame": 36,
+      "timeSeconds": 1.5,
+      "fallback": "hero/origin-desktop.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/origin/07.webp",
+      "url": "/assets/chronos/sequences/origin/07.webp",
+      "format": "webp",
+      "bytes": 21546,
+      "sha256": "733e9ddbbf6007a45b455d5cb44d5efa7245b54ab018e8b2327e7d8d6ccaa94a",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "origin",
+      "sourceFrame": 42,
+      "timeSeconds": 1.75,
+      "fallback": "hero/origin-desktop.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/origin/08.webp",
+      "url": "/assets/chronos/sequences/origin/08.webp",
+      "format": "webp",
+      "bytes": 22622,
+      "sha256": "6444820f63fcc7dfdde568a70885326b4a84c44deca0101938796046245bfcfa",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "origin",
+      "sourceFrame": 48,
+      "timeSeconds": 2.0,
+      "fallback": "hero/origin-desktop.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/origin/09.webp",
+      "url": "/assets/chronos/sequences/origin/09.webp",
+      "format": "webp",
+      "bytes": 23614,
+      "sha256": "f5bddd741bdcb0788e1ae3bc53bb0b17d4cc512b6aafa22e832b20adc9faacec",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "origin",
+      "sourceFrame": 54,
+      "timeSeconds": 2.25,
+      "fallback": "hero/origin-desktop.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/origin/10.webp",
+      "url": "/assets/chronos/sequences/origin/10.webp",
+      "format": "webp",
+      "bytes": 24106,
+      "sha256": "490da5c6319f25b682d53ac1ce56c3af236c68252946884822d697e3a063591c",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "origin",
+      "sourceFrame": 60,
+      "timeSeconds": 2.5,
+      "fallback": "hero/origin-desktop.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/origin/11.webp",
+      "url": "/assets/chronos/sequences/origin/11.webp",
+      "format": "webp",
+      "bytes": 24116,
+      "sha256": "4cbab3f1a7ef6a3cb7e389a4ef5e147ad4badead223169f4e8d0c694362a64fc",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "origin",
+      "sourceFrame": 66,
+      "timeSeconds": 2.75,
+      "fallback": "hero/origin-desktop.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/origin/12.webp",
+      "url": "/assets/chronos/sequences/origin/12.webp",
+      "format": "webp",
+      "bytes": 24180,
+      "sha256": "adc39ec067ea30a794e1d785336000a4b9a4764915c9737e0574b3664531eb92",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "origin",
+      "sourceFrame": 72,
+      "timeSeconds": 3.0,
+      "fallback": "hero/origin-desktop.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/origin/13.webp",
+      "url": "/assets/chronos/sequences/origin/13.webp",
+      "format": "webp",
+      "bytes": 24136,
+      "sha256": "257e4eff89192304f01ed31a210445c515a7709004ecaf49d406db3d2e14d3c6",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "origin",
+      "sourceFrame": 78,
+      "timeSeconds": 3.25,
+      "fallback": "hero/origin-desktop.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "sequences/origin/14.webp",
+      "url": "/assets/chronos/sequences/origin/14.webp",
+      "format": "webp",
+      "bytes": 24140,
+      "sha256": "bad134d325a23b67afa8414c28acde8de75d169142e16be93d48d4de9d851bc7",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 960,
+      "height": 540,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "sequence": "origin",
+      "sourceFrame": 83,
+      "timeSeconds": 3.4583,
+      "fallback": "hero/origin-desktop.webp",
+      "provenance": "CGI original del modelo ÉON 01 y estudio local .NET.",
+      "integration": "Muestra ordenada por nombre. Leer timeSeconds y diferir la descarga."
+    },
+    {
+      "path": "textures/heart-macro-depth.png",
+      "url": "/assets/chronos/textures/heart-macro-depth.png",
+      "format": "png",
+      "bytes": 114189,
+      "sha256": "7a7b2363ae683897863d19bc90b0347d745a42aa96f360a486db334cfd258431",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 1600,
+      "height": 1000,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "provenance": "Datos auxiliares originales procedurales, con Python y el estudio local.",
+      "integration": "Plano auxiliar de superficies opacas. El zafiro transparente queda fuera de la máscara."
+    },
+    {
+      "path": "textures/heart-macro-mask.png",
+      "url": "/assets/chronos/textures/heart-macro-mask.png",
+      "format": "png",
+      "bytes": 2889,
+      "sha256": "3cb06ed4c7fa49ab0d9e15b5daa5c0edc67ab864f239b8f1c5e2f3973dd74cba",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 1600,
+      "height": 1000,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "provenance": "Datos auxiliares originales procedurales, con Python y el estudio local.",
+      "integration": "Plano auxiliar de superficies opacas. El zafiro transparente queda fuera de la máscara."
+    },
+    {
+      "path": "textures/obsidian-backdrop.webp",
+      "url": "/assets/chronos/textures/obsidian-backdrop.webp",
+      "format": "webp",
+      "bytes": 4394,
+      "sha256": "3ab6603995e5be1f76096f966b286f0eb0d3f9c0211e7cab23c8ccb92fffdcfc",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 1440,
+      "height": 900,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "provenance": "Datos auxiliares originales procedurales, con Python y el estudio local.",
+      "integration": "Fondo ambiental sRGB. Usar #080A0D como base."
+    },
+    {
+      "path": "textures/origin-desktop-depth.png",
+      "url": "/assets/chronos/textures/origin-desktop-depth.png",
+      "format": "png",
+      "bytes": 96937,
+      "sha256": "612fb6ce0e67cc92929ac0dd3ebf4c38bc1aac69a02b8f6b22f52ce4fde530d3",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 1920,
+      "height": 1080,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "provenance": "Datos auxiliares originales procedurales, con Python y el estudio local.",
+      "integration": "Plano auxiliar de superficies opacas. El zafiro transparente queda fuera de la máscara."
+    },
+    {
+      "path": "textures/origin-desktop-mask.png",
+      "url": "/assets/chronos/textures/origin-desktop-mask.png",
+      "format": "png",
+      "bytes": 19586,
+      "sha256": "80dc7535dd6a93179937ebbba858287ca297bbc5960a5ce86ae9715238d112e0",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 1920,
+      "height": 1080,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "provenance": "Datos auxiliares originales procedurales, con Python y el estudio local.",
+      "integration": "Plano auxiliar de superficies opacas. El zafiro transparente queda fuera de la máscara."
+    },
+    {
+      "path": "textures/rubber-normal.png",
+      "url": "/assets/chronos/textures/rubber-normal.png",
+      "format": "png",
+      "bytes": 286990,
+      "sha256": "10271f0ea7309f261b4496e425ec6acad4f56af934f41b31b8a2a93891690a7a",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 512,
+      "height": 512,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "provenance": "Datos auxiliares originales procedurales, con Python y el estudio local.",
+      "integration": "Datos lineales auxiliares. Cargar solo para edición o visor."
+    },
+    {
+      "path": "textures/rubber-roughness.png",
+      "url": "/assets/chronos/textures/rubber-roughness.png",
+      "format": "png",
+      "bytes": 106087,
+      "sha256": "b35380c37c42b3d3509b5a9901180ace68dd864a50bf515fcd3334df12d2880a",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 512,
+      "height": 512,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "provenance": "Datos auxiliares originales procedurales, con Python y el estudio local.",
+      "integration": "Datos lineales auxiliares. Cargar solo para edición o visor."
+    },
+    {
+      "path": "textures/studio-light.hdr",
+      "url": "/assets/chronos/textures/studio-light.hdr",
+      "format": "hdr",
+      "bytes": 530481,
+      "sha256": "07f7b018f8351808bc4e9aaaf248483b527246a67095163725eeb6d65b229686",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 512,
+      "height": 256,
+      "focalPoint": null,
+      "provenance": "Datos auxiliares originales procedurales, con Python y el estudio local.",
+      "integration": "RGBE equirectangular lineal, ambiente opcional para el GLB."
+    },
+    {
+      "path": "textures/titanium-normal.png",
+      "url": "/assets/chronos/textures/titanium-normal.png",
+      "format": "png",
+      "bytes": 54985,
+      "sha256": "42948d2f6afd6fdc09fcc4d7ae6a262f21caee436a578a98edfae43f093bdd6a",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 512,
+      "height": 512,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "provenance": "Datos auxiliares originales procedurales, con Python y el estudio local.",
+      "integration": "Datos lineales auxiliares. Cargar solo para edición o visor."
+    },
+    {
+      "path": "textures/titanium-roughness.png",
+      "url": "/assets/chronos/textures/titanium-roughness.png",
+      "format": "png",
+      "bytes": 28233,
+      "sha256": "0278e381e9434ea0b6b499c989c4fda1d5fdd79de3574d379f8c671ee5b980e8",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "width": 512,
+      "height": 512,
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "provenance": "Datos auxiliares originales procedurales, con Python y el estudio local.",
+      "integration": "Datos lineales auxiliares. Cargar solo para edición o visor."
+    },
+    {
+      "path": "video/craft.mp4",
+      "url": "/assets/chronos/video/craft.mp4",
+      "format": "mp4",
+      "bytes": 1001330,
+      "sha256": "7f26a7fe6f9dbb99b3b8759ff608774fa671194f98c5f6b79da305dbb1e0778c",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "frames": 60,
+      "fps": 24,
+      "seconds": 2.5,
+      "codec": "h264",
+      "width": 1152,
+      "height": 648,
+      "audio": false,
+      "poster": "materials/crown-titanium.webp",
+      "fallback": "materials/crown-titanium.webp",
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "provenance": "CGI original, renderizado cuadro a cuadro y codificado con FFmpeg.",
+      "integration": "Cargar por escena y elegir un codec. Conservar el poster para el estado inicial y el movimiento reducido."
+    },
+    {
+      "path": "video/craft.webm",
+      "url": "/assets/chronos/video/craft.webm",
+      "format": "webm",
+      "bytes": 1053064,
+      "sha256": "bb4ea397f2f2bc34fe3d153643f5ddeacbd3f47b18adeb5440b84be09bfe9273",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "frames": 60,
+      "fps": 24,
+      "seconds": 2.5,
+      "codec": "vp9",
+      "width": 1152,
+      "height": 648,
+      "audio": false,
+      "poster": "materials/crown-titanium.webp",
+      "fallback": "materials/crown-titanium.webp",
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "provenance": "CGI original, renderizado cuadro a cuadro y codificado con FFmpeg.",
+      "integration": "Cargar por escena y elegir un codec. Conservar el poster para el estado inicial y el movimiento reducido."
+    },
+    {
+      "path": "video/final-mobile.mp4",
+      "url": "/assets/chronos/video/final-mobile.mp4",
+      "format": "mp4",
+      "bytes": 614203,
+      "sha256": "797ffe7ad8aba38f28fdd633b4c0bb02e124a75c84bdf457ce416b88a008af5d",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "frames": 78,
+      "fps": 24,
+      "seconds": 3.25,
+      "codec": "h264",
+      "width": 540,
+      "height": 720,
+      "audio": false,
+      "poster": "mobile/final-portrait.webp",
+      "fallback": "mobile/final-portrait.webp",
+      "focalPoint": [
+        0.52,
+        0.59
+      ],
+      "provenance": "CGI original, renderizado cuadro a cuadro y codificado con FFmpeg.",
+      "integration": "Cargar por escena y elegir un codec. Conservar el poster para el estado inicial y el movimiento reducido."
+    },
+    {
+      "path": "video/final.mp4",
+      "url": "/assets/chronos/video/final.mp4",
+      "format": "mp4",
+      "bytes": 664186,
+      "sha256": "1ea15a0ab3b8826ed19111f13b043bb3ac15e3f11b18a95825019929f2a8c08a",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "frames": 78,
+      "fps": 24,
+      "seconds": 3.25,
+      "codec": "h264",
+      "width": 1152,
+      "height": 648,
+      "audio": false,
+      "poster": "hero/final-desktop.webp",
+      "fallback": "hero/final-desktop.webp",
+      "focalPoint": [
+        0.7,
+        0.535
+      ],
+      "mobile": "video/final-mobile.mp4",
+      "provenance": "CGI original, renderizado cuadro a cuadro y codificado con FFmpeg.",
+      "integration": "Cargar por escena y elegir un codec. Conservar el poster para el estado inicial y el movimiento reducido."
+    },
+    {
+      "path": "video/final.webm",
+      "url": "/assets/chronos/video/final.webm",
+      "format": "webm",
+      "bytes": 726041,
+      "sha256": "88fe7451a18da6c6833249aa43e786ce905095e0250ede3600188ed3e65d3c2d",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "frames": 78,
+      "fps": 24,
+      "seconds": 3.25,
+      "codec": "vp9",
+      "width": 1152,
+      "height": 648,
+      "audio": false,
+      "poster": "hero/final-desktop.webp",
+      "fallback": "hero/final-desktop.webp",
+      "focalPoint": [
+        0.7,
+        0.535
+      ],
+      "mobile": "video/final-mobile.mp4",
+      "provenance": "CGI original, renderizado cuadro a cuadro y codificado con FFmpeg.",
+      "integration": "Cargar por escena y elegir un codec. Conservar el poster para el estado inicial y el movimiento reducido."
+    },
+    {
+      "path": "video/heart.mp4",
+      "url": "/assets/chronos/video/heart.mp4",
+      "format": "mp4",
+      "bytes": 1596919,
+      "sha256": "a8c04dd1e4726f83341a5225d03d9542c0d057cc5abb5a7266de287684749b9b",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "frames": 64,
+      "fps": 24,
+      "seconds": 2.6667,
+      "codec": "h264",
+      "width": 1152,
+      "height": 648,
+      "audio": false,
+      "poster": "movement/heart-macro.webp",
+      "fallback": "movement/heart-macro.webp",
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "provenance": "CGI original, renderizado cuadro a cuadro y codificado con FFmpeg.",
+      "integration": "Cargar por escena y elegir un codec. Conservar el poster para el estado inicial y el movimiento reducido."
+    },
+    {
+      "path": "video/heart.webm",
+      "url": "/assets/chronos/video/heart.webm",
+      "format": "webm",
+      "bytes": 1865700,
+      "sha256": "04803efde1938d0c4d6b1ebae0deec6371b9b566c2b2e7e97b4536339cebaf45",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "frames": 64,
+      "fps": 24,
+      "seconds": 2.6667,
+      "codec": "vp9",
+      "width": 1152,
+      "height": 648,
+      "audio": false,
+      "poster": "movement/heart-macro.webp",
+      "fallback": "movement/heart-macro.webp",
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "provenance": "CGI original, renderizado cuadro a cuadro y codificado con FFmpeg.",
+      "integration": "Cargar por escena y elegir un codec. Conservar el poster para el estado inicial y el movimiento reducido."
+    },
+    {
+      "path": "video/layers.mp4",
+      "url": "/assets/chronos/video/layers.mp4",
+      "format": "mp4",
+      "bytes": 763039,
+      "sha256": "bac0e352c093fb6eea056bc3926686d1df2c7179208b041b9d1fe61053bf423a",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "frames": 76,
+      "fps": 24,
+      "seconds": 3.1667,
+      "codec": "h264",
+      "width": 1152,
+      "height": 648,
+      "audio": false,
+      "poster": "engineering/layers.webp",
+      "fallback": "engineering/layers.webp",
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "provenance": "CGI original, renderizado cuadro a cuadro y codificado con FFmpeg.",
+      "integration": "Cargar por escena y elegir un codec. Conservar el poster para el estado inicial y el movimiento reducido."
+    },
+    {
+      "path": "video/layers.webm",
+      "url": "/assets/chronos/video/layers.webm",
+      "format": "webm",
+      "bytes": 919767,
+      "sha256": "ecf445eedbb7f0a1f4dae5de32971b3f8ddaa806832aa5a95fa70b57ee009173",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "frames": 76,
+      "fps": 24,
+      "seconds": 3.1667,
+      "codec": "vp9",
+      "width": 1152,
+      "height": 648,
+      "audio": false,
+      "poster": "engineering/layers.webp",
+      "fallback": "engineering/layers.webp",
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "provenance": "CGI original, renderizado cuadro a cuadro y codificado con FFmpeg.",
+      "integration": "Cargar por escena y elegir un codec. Conservar el poster para el estado inicial y el movimiento reducido."
+    },
+    {
+      "path": "video/origin-mobile.mp4",
+      "url": "/assets/chronos/video/origin-mobile.mp4",
+      "format": "mp4",
+      "bytes": 668336,
+      "sha256": "c6198273b862010f07887483ff5f16720497223dce8d2d31660bac48f0e82a0c",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "frames": 84,
+      "fps": 24,
+      "seconds": 3.5,
+      "codec": "h264",
+      "width": 540,
+      "height": 720,
+      "audio": false,
+      "poster": "mobile/origin-portrait.webp",
+      "fallback": "mobile/origin-portrait.webp",
+      "focalPoint": [
+        0.52,
+        0.59
+      ],
+      "provenance": "CGI original, renderizado cuadro a cuadro y codificado con FFmpeg.",
+      "integration": "Cargar por escena y elegir un codec. Conservar el poster para el estado inicial y el movimiento reducido."
+    },
+    {
+      "path": "video/origin.mp4",
+      "url": "/assets/chronos/video/origin.mp4",
+      "format": "mp4",
+      "bytes": 762291,
+      "sha256": "86643210a5b6aa94acde38d294199f02acc7aef65dae5965b3f902d5684fe088",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "frames": 84,
+      "fps": 24,
+      "seconds": 3.5,
+      "codec": "h264",
+      "width": 1152,
+      "height": 648,
+      "audio": false,
+      "poster": "hero/origin-desktop.webp",
+      "fallback": "hero/origin-desktop.webp",
+      "focalPoint": [
+        0.7,
+        0.535
+      ],
+      "mobile": "video/origin-mobile.mp4",
+      "provenance": "CGI original, renderizado cuadro a cuadro y codificado con FFmpeg.",
+      "integration": "Cargar por escena y elegir un codec. Conservar el poster para el estado inicial y el movimiento reducido."
+    },
+    {
+      "path": "video/origin.webm",
+      "url": "/assets/chronos/video/origin.webm",
+      "format": "webm",
+      "bytes": 806170,
+      "sha256": "a264c9f01223a321bfb5999ed0bb7e595cc3a672b79918e54b291fc7490105cf",
+      "usage": "Recurso original producido para CHRONOS. Uso en el proyecto. Sin licencia abierta declarada.",
+      "frames": 84,
+      "fps": 24,
+      "seconds": 3.5,
+      "codec": "vp9",
+      "width": 1152,
+      "height": 648,
+      "audio": false,
+      "poster": "hero/origin-desktop.webp",
+      "fallback": "hero/origin-desktop.webp",
+      "focalPoint": [
+        0.7,
+        0.535
+      ],
+      "mobile": "video/origin-mobile.mp4",
+      "provenance": "CGI original, renderizado cuadro a cuadro y codificado con FFmpeg.",
+      "integration": "Cargar por escena y elegir un codec. Conservar el poster para el estado inicial y el movimiento reducido."
+    }
+  ]
+}

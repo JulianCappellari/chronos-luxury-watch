@@ -1,0 +1,3 @@
+# Decisions (append-only ADRs)
+
+- 2026-12-01 · CHRONOS-PLAN-01 · ADR-01..ADR-18 for the web experience live in [docs/planning/DECISION_LOG.md](../../docs/planning/DECISION_LOG.md) (not duplicated here): Showcase pipeline A; Next 16 static export; TS 6.0.3; Tailwind 4 without component library; GSAP as the only DOM engine; no Lenis (reversible); 3D viewer gated; WebGL2 hero shader gated; exploded view on canvas; triggered videos; no prices; configurator state in URL; English copy (reversible); CSP hashes; Codex assets read-only; upscale rule; circular sapphire iris (reversible); Git blocked pending authorization.

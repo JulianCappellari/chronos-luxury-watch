@@ -1,0 +1,97 @@
+{
+  "files": 138,
+  "bytes": 22633200,
+  "formats": {
+    "webp": 113,
+    "svg": 3,
+    "glb": 1,
+    "png": 8,
+    "hdr": 1,
+    "mp4": 7,
+    "webm": 5
+  },
+  "video": {
+    "video/craft.mp4": {
+      "framesDecoded": 60,
+      "deltaMean": 1.403,
+      "maxAdjacentDelta": 2.248
+    },
+    "video/craft.webm": {
+      "framesDecoded": 60,
+      "deltaMean": 1.398,
+      "maxAdjacentDelta": 2.226
+    },
+    "video/final-mobile.mp4": {
+      "framesDecoded": 78,
+      "deltaMean": 0.48,
+      "maxAdjacentDelta": 0.75
+    },
+    "video/final.mp4": {
+      "framesDecoded": 78,
+      "deltaMean": 0.209,
+      "maxAdjacentDelta": 0.33
+    },
+    "video/final.webm": {
+      "framesDecoded": 78,
+      "deltaMean": 0.22,
+      "maxAdjacentDelta": 0.359
+    },
+    "video/heart.mp4": {
+      "framesDecoded": 64,
+      "deltaMean": 3.095,
+      "maxAdjacentDelta": 4.422
+    },
+    "video/heart.webm": {
+      "framesDecoded": 64,
+      "deltaMean": 3.098,
+      "maxAdjacentDelta": 4.398
+    },
+    "video/layers.mp4": {
+      "framesDecoded": 76,
+      "deltaMean": 0.69,
+      "maxAdjacentDelta": 1.21
+    },
+    "video/layers.webm": {
+      "framesDecoded": 76,
+      "deltaMean": 0.702,
+      "maxAdjacentDelta": 1.232
+    },
+    "video/origin-mobile.mp4": {
+      "framesDecoded": 84,
+      "deltaMean": 0.452,
+      "maxAdjacentDelta": 0.801
+    },
+    "video/origin.mp4": {
+      "framesDecoded": 84,
+      "deltaMean": 0.224,
+      "maxAdjacentDelta": 0.4
+    },
+    "video/origin.webm": {
+      "framesDecoded": 84,
+      "deltaMean": 0.239,
+      "maxAdjacentDelta": 0.416
+    }
+  },
+  "model": {
+    "triangles": 204744,
+    "vertices": 208608,
+    "drawPrimitives": 44,
+    "groups": [
+      "case",
+      "strap",
+      "movement",
+      "dial",
+      "hands",
+      "crystal"
+    ],
+    "variants": [
+      "obsidian-carbon",
+      "obsidian-umber",
+      "titanium-carbon",
+      "titanium-umber",
+      "champagne-carbon",
+      "champagne-umber"
+    ]
+  },
+  "checked": "File integrity, source geometry anchors and all video frames."
+}

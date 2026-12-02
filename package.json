@@ -1,0 +1,45 @@
+{
+  "name": "chronos-eon-01",
+  "version": "0.1.0",
+  "private": true,
+  "description": "CHRONOS ÉON 01 — cinematic watch experience (original CGI, conceptual calibre).",
+  "scripts": {
+    "gen:assets": "node scripts/gen-asset-manifest.mjs",
+    "predev": "npm run gen:assets",
+    "prebuild": "npm run gen:assets",
+    "dev": "next dev",
+    "build": "next build",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "e2e": "playwright test",
+    "budgets": "node scripts/check-budgets.mjs",
+    "csp": "node scripts/csp-hashes.mjs && node scripts/check-csp.mjs",
+    "capture": "node scripts/capture-motion.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "5.3.0",
+    "@fontsource/instrument-serif": "5.3.0",
+    "gsap": "3.15.1",
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.65.2",
+    "@tailwindcss/postcss": "4.3.5",
+    "@testing-library/react": "16.3.3",
+    "@testing-library/user-event": "^14.6.13",
+    "@types/node": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "@vitejs/plugin-react": "6.3.0",
+    "eslint": "10.16.0",
+    "eslint-config-next": "16.4.6",
+    "jsdom": "^31.0.1",
+    "tailwindcss": "4.3.5",
+    "typescript": "6.0.3",
+    "vitest": "5.1.2"
+  }
+}

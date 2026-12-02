@@ -1,0 +1,6 @@
+{
+  "_note": "Gzipped bytes; targets from docs/planning/TECH_ARCHITECTURE.md section 9. Exceeding any limit fails npm run budgets.",
+  "firstLoadJsGz": 174080,
+  "cssGz": 25600,
+  "htmlGz": 40960
+}

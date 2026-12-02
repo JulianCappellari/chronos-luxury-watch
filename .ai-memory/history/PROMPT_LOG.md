@@ -1,0 +1,9 @@
+# Prompt Log
+
+| Prompt ID | Date/time | Agent | Task ID | Safe request | Acceptance criteria | Outcome | Session |
+|---|---|---|---|---|---|---|---|
+| P-20261201-001 | 2026-12-01 Buenos Aires | Codex | CHRONOS-VIS-01 | Producir campaña audiovisual original de reloj ficticio | Maestro único, seis capítulos, optimización, documentación, QA y handoff sin frontend | DONE | sessions/CHRONOS-VIS-01.md |
+| P-20261201-002 | 2026-12-01 Buenos Aires | Claude Code (Opus 5.5) | CHRONOS-PLAN-01 | Planificar como equipo principal de arquitectura y dirección creativa: auditar la producción de Codex y entregar producto, arte, storyboard, arquitectura, motion, 3D, configurador, responsive, performance, a11y, QA, backlog por fases, decision log y handoff a Sonnet. Sin implementar, sin instalar, sin tocar assets. | 9 documentos en docs/planning; assets inspeccionados sin inventar capacidades; decisiones cerradas o marcadas BLOCKED/supuesto; memoria actualizada | DONE | sessions/CHRONOS-PLAN-01.md |
+| P-20261201-003 | 2026-12-01 Buenos Aires | Claude Code (Opus 5.5) | CHRONOS-PLAN-01 | El usuario aportó la guía PDF de librerías UX/UI y animaciones 2026 (47 pp.) para aplicarla al resultado | Evaluar las 61 herramientas e incorporarlas al stack donde aporten | DONE (evaluada y aplicada en la selección; la implementación corresponde a Sonnet) | sessions/CHRONOS-PLAN-01.md |
+| P-20261201-004 | 2026-12-01 Buenos Aires | Claude Sonnet 5.5 | CHRONOS-IMPL-F0 | Sonnet implementation brief: follow Opus handoff, implement CHRONOS by phases with real verification | Phase 0 bootstrap done and verified; next F1-01 | IN_PROGRESS | handoffs/LATEST_HANDOFF.md |
+| P-20261202-005 | 2026-12-02 Buenos Aires | Claude Sonnet 5.5 | CHRONOS-IMPL-F1-F9 | Authorized git init and asked to implement everything pending after Phase 0 | Phases 1-9 implemented and verified; git initialized, no commits | DONE | handoffs/LATEST_HANDOFF.md |
