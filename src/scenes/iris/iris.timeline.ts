@@ -44,7 +44,9 @@ export function buildIris(ctx: SceneContext, { desktop, onProgress }: { desktop:
     stage.dataset.iris = open ? 'on' : 'off';
     stage.style.setProperty('--iris-r', `${irisRadius(p, rs, rmax).toFixed(1)}px`);
     posterWrap.style.transform = `scale(${irisZoom(p).toFixed(4)})`;
-    const q = clamp01((p - 0.8) / 0.2);
+    // Desktop reframes the macro over the last 20%. Mobile keeps it full-bleed: the stage still scrolls out for one
+    // more screen after the pin, so fading to obsidian would leave a full screen of black.
+    const q = desktop ? clamp01((p - 0.8) / 0.2) : 0;
     const eq = 1 - (1 - q) ** 3;
     const zoom = 1.25 - 0.25 * clamp01(p / 0.8); // macro counter-zoom while the camera "passes through"
     if (desktop) {
