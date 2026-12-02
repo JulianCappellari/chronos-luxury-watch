@@ -30,8 +30,14 @@ export function prepareInlineSvg(svg: string, opts: { label?: string } = {}): st
 export function c01DiagramMarkup(): string {
   const svg = readPublicSvg('engineering/c01-diagram.svg');
   const kept = svg.replace(/<text\b[^>]*>([^<]*)<\/text>/g, (full, t: string) => (/^\s*0[1-5]\s*$/.test(t) ? full : ''));
+  // Numerals 01 and 05 sit at the far left of the original drawing, ~270 units away from their leader lines.
+  // Bring them next to the line start (right-aligned, same 20-unit gap the right-hand labels use) and trim the empty
+  // left margin of the viewBox. Operates on the build-time copy only.
+  const near = kept
+    .replace(/<text([^>]*?)\sx="65"([^>]*)>(0[15])<\/text>/g, '<text$1 x="314" text-anchor="end"$2>$3</text>')
+    .replace('viewBox="0 0 1440 930"', 'viewBox="230 0 1210 930"');
   // Remove the opaque background so the chapter's graphite shows through.
-  const noBg = kept.replace(/<rect width="1440" height="930" fill="#101319"\s*\/?>(<\/rect>)?/, '');
+  const noBg = near.replace(/<rect width="1440" height="930" fill="#101319"\s*\/?>(<\/rect>)?/, '');
   return prepareInlineSvg(noBg);
 }
 

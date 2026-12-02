@@ -26,6 +26,13 @@ describe('inline SVG safety', () => {
     expect(c01).toMatch(/>01</);
     expect(c01).not.toContain('fill="#101319"');
   });
+  it('numerals 01 and 05 are moved next to their leader lines', () => {
+    const c01 = c01DiagramMarkup();
+    expect(c01).toMatch(/x="314" text-anchor="end"[^>]*>01</);
+    expect(c01).toMatch(/x="314" text-anchor="end"[^>]*>05</);
+    expect(c01).not.toContain('x="65"');
+    expect(c01).toContain('viewBox="230 0 1210 930"');
+  });
   it('is hidden from assistive tech (page supplies the text alternative)', () => {
     expect(c01DiagramMarkup()).toContain('aria-hidden="true"');
   });
