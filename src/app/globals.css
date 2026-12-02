@@ -117,7 +117,13 @@ button:disabled { cursor: default; }
   position: fixed; inset: 0 0 auto 0; z-index: 50; height: var(--header-h);
   display: flex; align-items: center; justify-content: space-between; gap: 1rem;
   padding: 0 var(--margin);
-  background: linear-gradient(to bottom, color-mix(in srgb, var(--color-obsidian) 88%, transparent), transparent);
+}
+/* Scrim behind the fixed header: content scrolling underneath must never collide with the wordmark/controls. */
+.site-header::before {
+  content: ""; position: absolute; inset: 0 0 -18px 0; z-index: -1; pointer-events: none;
+  background: linear-gradient(to bottom, rgb(8 10 13 / 0.96) 0%, rgb(8 10 13 / 0.9) 60%, rgb(8 10 13 / 0.5) 100%);
+  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+  -webkit-mask-image: linear-gradient(to bottom, #000 70%, transparent); mask-image: linear-gradient(to bottom, #000 70%, transparent);
 }
 .site-header__brand img { height: 28px; width: auto; }
 .site-header__tools { display: flex; align-items: center; gap: 0.75rem; }
