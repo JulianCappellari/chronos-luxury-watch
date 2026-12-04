@@ -1,10 +1,11 @@
 'use client';
-import { useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { COPY } from '@/content/copy';
 import { ResponsivePoster } from '@/components/media/ResponsivePoster';
 import { CinematicVideo } from '@/components/media/CinematicVideo';
 import { useScene } from '@/motion/useScene';
 import { asset } from '@/lib/assets/assets';
+import { useExperience } from '@/providers/ExperienceProvider';
 
 const STATION_START = 0.25; // first quarter: title + clip; the rest is split in three stations
 
@@ -13,6 +14,20 @@ export function HeartScene() {
   const [active, setActive] = useState(-1); // -1 = intro phase (poster + clip); stations start after 25% of the scroll
   const pinTrigger = useRef<{ start: number; end: number } | null>(null);
   const motionOn = useRef(false);
+  const { hydrated } = useExperience();
+  const [near, setNear] = useState(false);
+
+  useEffect(() => {
+    const el = root.current;
+    if (!el || !hydrated) return;
+    const observer = new IntersectionObserver(([entry]) => {
+      if (!entry || entry.intersectionRatio <= 0) return;
+      setNear(true);
+      observer.disconnect();
+    }, { threshold: .01 });
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, [hydrated]);
 
   useScene(root, ({ gsap, ScrollTrigger, scope, reduced, onCleanup }) => {
     motionOn.current = false;
@@ -64,9 +79,10 @@ export function HeartScene() {
         </div>
 
         <div className="heart__frame">
-          <ResponsivePoster src="movement/heart-macro.webp" alt={COPY.heart.posterAlt} scalePolicy="macro" className="heart__poster" />
+          {near && <ResponsivePoster src="movement/heart-macro.webp" alt={COPY.heart.posterAlt} scalePolicy="macro" className="heart__poster" />}
+          <noscript><ResponsivePoster src="movement/heart-macro.webp" alt={COPY.heart.posterAlt} scalePolicy="macro" className="heart__poster" /></noscript>
           <CinematicVideo id="heart" className="heart__video" posterAlt={COPY.heart.posterAlt} />
-          {COPY.heart.stations.map((s, i) => {
+          {near && COPY.heart.stations.map((s, i) => {
             const a = asset(s.asset);
             return (
               // eslint-disable-next-line @next/next/no-img-element
@@ -90,8 +106,10 @@ export function HeartScene() {
             return (
               <li key={s.id} className="station" data-on={active === i}>
                 {/* Figure used by the static / reduced edition only (hidden while the pinned scene runs) */}
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img className="station__fig" src={a.url} width={a.width} height={a.height} alt={s.alt} loading="lazy" decoding="async" />
+                <div className="station__still">
+                  {near && <ResponsivePoster src={a.key} alt={s.alt} scalePolicy="macro" className="station__fig" />}
+                  <noscript><ResponsivePoster src={a.key} alt={s.alt} scalePolicy="macro" className="station__fig" /></noscript>
+                </div>
                 <p className="station__text"><strong>{s.label}.</strong> {s.text}</p>
               </li>
             );

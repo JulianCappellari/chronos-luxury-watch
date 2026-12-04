@@ -27,7 +27,7 @@ export function PrecisionScene({ c01Svg }: { c01Svg: string }) {
   const root = useRef<HTMLElement>(null);
   const ctrl = useRef<SequenceController>(null);
   const trig = useRef<{ start: number; end: number } | null>(null);
-  const { reducedMotion, hydrated } = useExperience();
+  const { reducedMotion, hydrated, saveData } = useExperience();
   const [stage, setStage] = useState(-1);
   const [near, setNear] = useState(false);
   const [status, setStatus] = useState<SequenceStatus>('idle');
@@ -35,25 +35,36 @@ export function PrecisionScene({ c01Svg }: { c01Svg: string }) {
   // Preload the 20 frames when the scene is about two screens away (i.e. as chapter 3 is entered).
   useEffect(() => {
     const el = root.current;
-    if (!el || !hydrated || reducedMotion) return;
+    if (!el || !hydrated || reducedMotion || saveData) return;
     const io = new IntersectionObserver(([e]) => e?.isIntersecting && setNear(true), { rootMargin: '250% 0px 250% 0px' });
     io.observe(el);
     return () => io.disconnect();
-  }, [hydrated, reducedMotion]);
+  }, [hydrated, reducedMotion, saveData]);
 
   useScene(root, ({ ScrollTrigger, scope, reduced, onCleanup }) => {
     trig.current = null;
-    if (reduced) return;
+    if (reduced || saveData) return;
     const stageEl = scope.querySelector<HTMLElement>('.precision__stage');
     if (!stageEl) return;
     scope.dataset.motion = 'on';
+    // After Craft's pull-back this pin takes over from the same frame: hidden until its own start is reached.
+    // Measured from the layout, not from ScrollTrigger callbacks, so a refresh or a jump at rest cannot leave it stale.
+    const pin = scope.querySelector<HTMLElement>('.precision__pin') ?? scope;
+    const live = () => {
+      const v = pin.getBoundingClientRect().top <= 1 ? 'true' : 'false';
+      if (scope.dataset.live !== v) scope.dataset.live = v;
+    };
+    live();
+    window.addEventListener('scroll', live, { passive: true });
+    window.addEventListener('resize', live);
+    onCleanup(() => { window.removeEventListener('scroll', live); window.removeEventListener('resize', live); });
     const st = ScrollTrigger.create({
       trigger: scope.querySelector('.precision__pin') ?? scope,
       start: 'top top',
       end: 'bottom bottom',
       invalidateOnRefresh: true,
       refreshPriority: 30,
-      onRefresh: (self) => (trig.current = { start: self.start, end: self.end }),
+      onRefresh: (self) => { trig.current = { start: self.start, end: self.end }; live(); },
       onUpdate: (self) => {
         ctrl.current?.setProgress(self.progress);
         const s = stageForProgress(self.progress);
@@ -64,11 +75,12 @@ export function PrecisionScene({ c01Svg }: { c01Svg: string }) {
     onCleanup(() => {
       st.kill();
       delete scope.dataset.motion;
+      delete scope.dataset.live;
       setStage(-1);
     });
-  });
+  }, [saveData]);
 
-  const motion = hydrated && !reducedMotion && status === 'ready';
+  const motion = hydrated && !reducedMotion && !saveData && status === 'ready';
   const goStage = (i: number) => {
     const n = Math.max(0, Math.min(PRECISION_STAGES.length - 1, i));
     const t = trig.current;
@@ -81,6 +93,19 @@ export function PrecisionScene({ c01Svg }: { c01Svg: string }) {
   const onKey = (e: React.KeyboardEvent) => {
     if (e.key === 'ArrowRight' || e.key === 'ArrowDown') (e.preventDefault(), goStage(stage + 1));
     if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') (e.preventDefault(), goStage(stage - 1));
+  };
+
+  const partRefs = useRef<Array<HTMLButtonElement | null>>([]);
+  /** Roving focus over the six layers: arrows, Home and End move and select, like the viewer. */
+  const onPartKey = (i: number) => (e: React.KeyboardEvent) => {
+    const last = PRECISION_STAGES.length - 1;
+    const to = e.key === 'ArrowRight' || e.key === 'ArrowDown' ? Math.min(last, i + 1)
+      : e.key === 'ArrowLeft' || e.key === 'ArrowUp' ? Math.max(0, i - 1)
+      : e.key === 'Home' ? 0 : e.key === 'End' ? last : -1;
+    if (to < 0) return;
+    e.preventDefault();
+    partRefs.current[to]?.focus();
+    goStage(to);
   };
 
   const cur = stage >= 0 ? PRECISION_STAGES[stage]! : null;
@@ -122,7 +147,7 @@ export function PrecisionScene({ c01Svg }: { c01Svg: string }) {
               </span>
             )}
           </div>
-          <p className="precision__legend" aria-live="polite">
+          <p className="precision__legend" aria-live="polite" aria-atomic="true">
             {part ? (
               <>
                 <strong>{part.n} · {part.name}</strong> {part.text}
@@ -134,15 +159,27 @@ export function PrecisionScene({ c01Svg }: { c01Svg: string }) {
         </div>
 
         <div className="precision__stepper" role="group" aria-label={COPY.precision.stepperLabel}>
-          <button type="button" onClick={() => goStage(stage - 1)} disabled={stage <= 0}>{COPY.precision.prev}</button>
-          <span className="precision__count" aria-hidden="true">{Math.max(stage + 1, 0)} / {PRECISION_STAGES.length}</span>
-          <button type="button" onClick={() => goStage(stage + 1)} disabled={stage >= PRECISION_STAGES.length - 1}>{COPY.precision.next}</button>
+          <button type="button" onClick={() => goStage(stage - 1)} disabled={stage <= 0} aria-label={COPY.precision.prev}>{COPY.precision.prevShort}</button>
+          <span className="precision__count" aria-hidden="true">{COPY.precision.layerWord} {Math.max(stage + 1, 0)} / {PRECISION_STAGES.length}</span>
+          <button type="button" onClick={() => goStage(stage + 1)} disabled={stage >= PRECISION_STAGES.length - 1} aria-label={COPY.precision.next}>{COPY.precision.nextShort}</button>
         </div>
 
         <ol className="precision__parts" aria-label={COPY.precision.partsLabel}>
           {COPY.precision.parts.map((p, i) => (
-            <li key={p.id} data-on={stage === i} aria-current={stage === i ? 'step' : undefined}>
-              <span className="precision__part-n">{p.n}</span> {p.name}
+            <li key={p.id} data-on={stage === i}>
+              <button
+                type="button"
+                ref={(el) => { partRefs.current[i] = el; }}
+                tabIndex={i === Math.max(stage, 0) ? 0 : -1}
+                aria-current={stage === i ? 'step' : undefined}
+                aria-label={`${COPY.precision.layerWord} ${i + 1} ${COPY.precision.ofWord} ${PRECISION_STAGES.length}: ${p.name}`}
+                onClick={() => goStage(i)}
+                onKeyDown={onPartKey(i)}
+              >
+                <span className="precision__part-n" aria-hidden="true">{p.n}</span>
+                <span className="precision__part-name" aria-hidden="true">{p.name}</span>
+                <span className="precision__part-text" aria-hidden="true">{p.text}</span>
+              </button>
             </li>
           ))}
         </ol>

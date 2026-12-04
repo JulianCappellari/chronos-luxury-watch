@@ -300,7 +300,22 @@ export const MANIFEST: readonly RawAsset[] = [
   "width": 1920,
   "height": 1080,
   "fallback": "hero/origin-desktop-compact.webp",
-  "mobile": "mobile/origin-portrait.webp"
+  "mobile": "mobile/origin-cut.webp"
+ },
+ {
+  "key": "hero/origin-registered-dark.webp",
+  "url": "/assets/chronos/hero/origin-registered-dark.webp",
+  "kind": "image",
+  "format": "webp",
+  "bytes": 25948,
+  "sha256": "1245ea78b89ad0cfd36514a9874b794a8dd10c93330d7fe8e21d5f8f4e17fce1",
+  "focalPoint": [
+   0.702,
+   0.535
+  ],
+  "width": 1440,
+  "height": 810,
+  "fallback": "hero/origin-desktop.webp"
  },
  {
   "key": "hero/origin-silhouette.webp",
@@ -316,6 +331,186 @@ export const MANIFEST: readonly RawAsset[] = [
   "width": 1440,
   "height": 810,
   "fallback": "hero/origin-desktop.webp"
+ },
+ {
+  "key": "inspection/champagne-carbon-back.webp",
+  "url": "/assets/chronos/inspection/champagne-carbon-back.webp",
+  "kind": "image",
+  "format": "webp",
+  "bytes": 68098,
+  "sha256": "7bfeaa2b2c584d2958df528a335ea22d45ec230245522b84638f21df711124cc",
+  "focalPoint": [
+   0.5,
+   0.52
+  ],
+  "width": 900,
+  "height": 1080,
+  "fallback": "configurator/champagne-carbon-back.webp"
+ },
+ {
+  "key": "inspection/champagne-carbon-front.webp",
+  "url": "/assets/chronos/inspection/champagne-carbon-front.webp",
+  "kind": "image",
+  "format": "webp",
+  "bytes": 75214,
+  "sha256": "d03cf5116b1f0072b9baf554907bcd4fba3c1426809c47b64c1ecdf6b7f78f9a",
+  "focalPoint": [
+   0.5,
+   0.52
+  ],
+  "width": 900,
+  "height": 1080,
+  "fallback": "configurator/champagne-carbon-front.webp"
+ },
+ {
+  "key": "inspection/champagne-umber-back.webp",
+  "url": "/assets/chronos/inspection/champagne-umber-back.webp",
+  "kind": "image",
+  "format": "webp",
+  "bytes": 70024,
+  "sha256": "c5b8b8e0a170a43f23664eacd76aa042613aaa9e5f7ac15e1238be5f45e79df6",
+  "focalPoint": [
+   0.5,
+   0.52
+  ],
+  "width": 900,
+  "height": 1080,
+  "fallback": "configurator/champagne-umber-back.webp"
+ },
+ {
+  "key": "inspection/champagne-umber-front.webp",
+  "url": "/assets/chronos/inspection/champagne-umber-front.webp",
+  "kind": "image",
+  "format": "webp",
+  "bytes": 78090,
+  "sha256": "a9dc41e0f28ad12e8f2365584b390b30eb9d2be5d8f3cf78fc077503e5493076",
+  "focalPoint": [
+   0.5,
+   0.52
+  ],
+  "width": 900,
+  "height": 1080,
+  "fallback": "configurator/champagne-umber-front.webp"
+ },
+ {
+  "key": "inspection/obsidian-carbon-back.webp",
+  "url": "/assets/chronos/inspection/obsidian-carbon-back.webp",
+  "kind": "image",
+  "format": "webp",
+  "bytes": 61408,
+  "sha256": "fb28d520f1fb04cd75689506d958f1b4a4139da037a7a80de2e5c5437492e3c0",
+  "focalPoint": [
+   0.5,
+   0.52
+  ],
+  "width": 900,
+  "height": 1080,
+  "fallback": "configurator/obsidian-carbon-back.webp"
+ },
+ {
+  "key": "inspection/obsidian-carbon-front.webp",
+  "url": "/assets/chronos/inspection/obsidian-carbon-front.webp",
+  "kind": "image",
+  "format": "webp",
+  "bytes": 72740,
+  "sha256": "485e0ff0bcb0528f7b0f66f22cb4598296ab117874ffe1b90a457cbce03674a4",
+  "focalPoint": [
+   0.5,
+   0.52
+  ],
+  "width": 900,
+  "height": 1080,
+  "fallback": "configurator/obsidian-carbon-front.webp"
+ },
+ {
+  "key": "inspection/obsidian-umber-back.webp",
+  "url": "/assets/chronos/inspection/obsidian-umber-back.webp",
+  "kind": "image",
+  "format": "webp",
+  "bytes": 64034,
+  "sha256": "d3c27e908827c8b6ec7e64e64e8463bed23dc4b8b28ac834688299f00d0b16d6",
+  "focalPoint": [
+   0.5,
+   0.52
+  ],
+  "width": 900,
+  "height": 1080,
+  "fallback": "configurator/obsidian-umber-back.webp"
+ },
+ {
+  "key": "inspection/obsidian-umber-front.webp",
+  "url": "/assets/chronos/inspection/obsidian-umber-front.webp",
+  "kind": "image",
+  "format": "webp",
+  "bytes": 76374,
+  "sha256": "77d61d3a98a95b00db9c3b4b8ccfc6425029a68adf1f07db59da4467d2104ed7",
+  "focalPoint": [
+   0.5,
+   0.52
+  ],
+  "width": 900,
+  "height": 1080,
+  "fallback": "configurator/obsidian-umber-front.webp"
+ },
+ {
+  "key": "inspection/titanium-carbon-back.webp",
+  "url": "/assets/chronos/inspection/titanium-carbon-back.webp",
+  "kind": "image",
+  "format": "webp",
+  "bytes": 63186,
+  "sha256": "c76464fbebdbce7df296b83823c6bdbea6e1cdf253d0aa572e687583df496566",
+  "focalPoint": [
+   0.5,
+   0.52
+  ],
+  "width": 900,
+  "height": 1080,
+  "fallback": "configurator/titanium-carbon-back.webp"
+ },
+ {
+  "key": "inspection/titanium-carbon-front.webp",
+  "url": "/assets/chronos/inspection/titanium-carbon-front.webp",
+  "kind": "image",
+  "format": "webp",
+  "bytes": 71722,
+  "sha256": "a6a76a47a7aa3da5af9d9f3e55ae4359d820ed04f168b45219a6d3a6de37ba8b",
+  "focalPoint": [
+   0.5,
+   0.52
+  ],
+  "width": 900,
+  "height": 1080,
+  "fallback": "configurator/titanium-carbon-front.webp"
+ },
+ {
+  "key": "inspection/titanium-umber-back.webp",
+  "url": "/assets/chronos/inspection/titanium-umber-back.webp",
+  "kind": "image",
+  "format": "webp",
+  "bytes": 66040,
+  "sha256": "80e9672c1864ebdf309cd61a16fa18f5397191a2e18d3123992fb4874a4752a3",
+  "focalPoint": [
+   0.5,
+   0.52
+  ],
+  "width": 900,
+  "height": 1080,
+  "fallback": "configurator/titanium-umber-back.webp"
+ },
+ {
+  "key": "inspection/titanium-umber-front.webp",
+  "url": "/assets/chronos/inspection/titanium-umber-front.webp",
+  "kind": "image",
+  "format": "webp",
+  "bytes": 75322,
+  "sha256": "dd0ef91ce745009152902846e2e8472c9eafb7b420e1bf136f8c6ed6490da198",
+  "focalPoint": [
+   0.5,
+   0.52
+  ],
+  "width": 900,
+  "height": 1080,
+  "fallback": "configurator/titanium-umber-front.webp"
  },
  {
   "key": "materials/bezel-and-sapphire.webp",
@@ -417,6 +612,35 @@ export const MANIFEST: readonly RawAsset[] = [
   "fallback": "mobile/final-portrait-compact.webp"
  },
  {
+  "key": "mobile/origin-cut-compact.webp",
+  "url": "/assets/chronos/mobile/origin-cut-compact.webp",
+  "kind": "image",
+  "format": "webp",
+  "bytes": 31046,
+  "sha256": "2d03173d05d2da6f1a9fc8e083f60af93abea0ab8fbf8ef0b83151b4e494d3b7",
+  "focalPoint": [
+   0.67,
+   0.633
+  ],
+  "width": 540,
+  "height": 960
+ },
+ {
+  "key": "mobile/origin-cut.webp",
+  "url": "/assets/chronos/mobile/origin-cut.webp",
+  "kind": "image",
+  "format": "webp",
+  "bytes": 89516,
+  "sha256": "c0ccb995357de0d41521ec1d7420c27130c0c6b3bd5ef87a5fa76d9ed824f6ee",
+  "focalPoint": [
+   0.67,
+   0.633
+  ],
+  "width": 900,
+  "height": 1600,
+  "fallback": "mobile/origin-cut-compact.webp"
+ },
+ {
   "key": "mobile/origin-portrait-compact.webp",
   "url": "/assets/chronos/mobile/origin-portrait-compact.webp",
   "kind": "image",
@@ -450,8 +674,8 @@ export const MANIFEST: readonly RawAsset[] = [
   "url": "/assets/chronos/movement/heart-macro.webp",
   "kind": "image",
   "format": "webp",
-  "bytes": 157052,
-  "sha256": "75c773cac3c96636043b0cf06977347d2a2df127de2c0ed1d1bfa55611b774f8",
+  "bytes": 157548,
+  "sha256": "77391d552a2d7e157d80454d3ffae41ae342effeea00d0a4abd269f373909f6c",
   "focalPoint": [
    0.52,
    0.51
@@ -650,6 +874,278 @@ export const MANIFEST: readonly RawAsset[] = [
   ],
   "width": 1080,
   "height": 850
+ },
+ {
+  "key": "sequences/bridge/00.webp",
+  "url": "/assets/chronos/sequences/bridge/00.webp",
+  "kind": "sequence-frame",
+  "format": "webp",
+  "bytes": 25280,
+  "sha256": "80d021189b8727c941265ce6ed6224494341ba64f524a34ec2faeebe4138a315",
+  "focalPoint": [
+   0.49,
+   0.54
+  ],
+  "width": 960,
+  "height": 540,
+  "fallback": "materials/strap-and-lug.webp",
+  "sequence": "bridge",
+  "timeSeconds": 0
+ },
+ {
+  "key": "sequences/bridge/01.webp",
+  "url": "/assets/chronos/sequences/bridge/01.webp",
+  "kind": "sequence-frame",
+  "format": "webp",
+  "bytes": 25100,
+  "sha256": "c94f2175a86b0ce348b8733e5da3daaa319960c3fef774eb5d7ec9f1def0c356",
+  "focalPoint": [
+   0.48978147600733807,
+   0.5390166420330212
+  ],
+  "width": 960,
+  "height": 540,
+  "fallback": "materials/strap-and-lug.webp",
+  "sequence": "bridge",
+  "timeSeconds": 0.1667
+ },
+ {
+  "key": "sequences/bridge/02.webp",
+  "url": "/assets/chronos/sequences/bridge/02.webp",
+  "kind": "sequence-frame",
+  "format": "webp",
+  "bytes": 25300,
+  "sha256": "7c036a54434eb0f1c87bf9224693085babc325b7af78eb7621a75324b41274b1",
+  "focalPoint": [
+   0.489135454576426,
+   0.5361095455939171
+  ],
+  "width": 960,
+  "height": 540,
+  "fallback": "materials/strap-and-lug.webp",
+  "sequence": "bridge",
+  "timeSeconds": 0.3333
+ },
+ {
+  "key": "sequences/bridge/03.webp",
+  "url": "/assets/chronos/sequences/bridge/03.webp",
+  "kind": "sequence-frame",
+  "format": "webp",
+  "bytes": 24654,
+  "sha256": "f75bf5deef5b4bb0e79c6863adc76d79d890b72e8dce7a5fd27f5cfbeaeae888",
+  "focalPoint": [
+   0.4880901699437495,
+   0.5314057647468726
+  ],
+  "width": 960,
+  "height": 540,
+  "fallback": "materials/strap-and-lug.webp",
+  "sequence": "bridge",
+  "timeSeconds": 0.5
+ },
+ {
+  "key": "sequences/bridge/04.webp",
+  "url": "/assets/chronos/sequences/bridge/04.webp",
+  "kind": "sequence-frame",
+  "format": "webp",
+  "bytes": 23094,
+  "sha256": "360a1eaa26161ff90452a42bb5773e32a976dbebd3685cdd2f03ed8d3638000a",
+  "focalPoint": [
+   0.48669130606358857,
+   0.5251108772861487
+  ],
+  "width": 960,
+  "height": 540,
+  "fallback": "materials/strap-and-lug.webp",
+  "sequence": "bridge",
+  "timeSeconds": 0.6667
+ },
+ {
+  "key": "sequences/bridge/05.webp",
+  "url": "/assets/chronos/sequences/bridge/05.webp",
+  "kind": "sequence-frame",
+  "format": "webp",
+  "bytes": 23852,
+  "sha256": "5a2ae236fccffd87660513b96777fa52ee856a78d5e951e2c86fc05ca3668f87",
+  "focalPoint": [
+   0.485,
+   0.5175000000000001
+  ],
+  "width": 960,
+  "height": 540,
+  "fallback": "materials/strap-and-lug.webp",
+  "sequence": "bridge",
+  "timeSeconds": 0.8333
+ },
+ {
+  "key": "sequences/bridge/06.webp",
+  "url": "/assets/chronos/sequences/bridge/06.webp",
+  "kind": "sequence-frame",
+  "format": "webp",
+  "bytes": 23126,
+  "sha256": "dd0b7c99cda936e8c6fb443a5fb19b31afbf6696baf5551a73174807ace57926",
+  "focalPoint": [
+   0.4830901699437495,
+   0.5089057647468727
+  ],
+  "width": 960,
+  "height": 540,
+  "fallback": "materials/strap-and-lug.webp",
+  "sequence": "bridge",
+  "timeSeconds": 1
+ },
+ {
+  "key": "sequences/bridge/07.webp",
+  "url": "/assets/chronos/sequences/bridge/07.webp",
+  "kind": "sequence-frame",
+  "format": "webp",
+  "bytes": 23586,
+  "sha256": "9e7adccf95896600e7fdfa5c27e5602401948d49cb69ba617bd00c6dc64fc96c",
+  "focalPoint": [
+   0.48104528463267654,
+   0.4997037808470444
+  ],
+  "width": 960,
+  "height": 540,
+  "fallback": "materials/strap-and-lug.webp",
+  "sequence": "bridge",
+  "timeSeconds": 1.1667
+ },
+ {
+  "key": "sequences/bridge/08.webp",
+  "url": "/assets/chronos/sequences/bridge/08.webp",
+  "kind": "sequence-frame",
+  "format": "webp",
+  "bytes": 29114,
+  "sha256": "b6b79b75e985b826be7df5861b1412f6db7fb486cc96e4172dc35e3bb6c19999",
+  "focalPoint": [
+   0.4789547153673234,
+   0.4902962191529556
+  ],
+  "width": 960,
+  "height": 540,
+  "fallback": "materials/strap-and-lug.webp",
+  "sequence": "bridge",
+  "timeSeconds": 1.3333
+ },
+ {
+  "key": "sequences/bridge/09.webp",
+  "url": "/assets/chronos/sequences/bridge/09.webp",
+  "kind": "sequence-frame",
+  "format": "webp",
+  "bytes": 29462,
+  "sha256": "76f9932b2d7199fea91d0c62e6deb7d10d263a9ff261054e2b47baf749d3d070",
+  "focalPoint": [
+   0.4769098300562505,
+   0.4810942352531274
+  ],
+  "width": 960,
+  "height": 540,
+  "fallback": "materials/strap-and-lug.webp",
+  "sequence": "bridge",
+  "timeSeconds": 1.5
+ },
+ {
+  "key": "sequences/bridge/10.webp",
+  "url": "/assets/chronos/sequences/bridge/10.webp",
+  "kind": "sequence-frame",
+  "format": "webp",
+  "bytes": 26686,
+  "sha256": "2d44252cf2ff9da0da7f2b7452b7757dfc19838bc182b926c7736057e1aecb44",
+  "focalPoint": [
+   0.475,
+   0.47250000000000003
+  ],
+  "width": 960,
+  "height": 540,
+  "fallback": "materials/strap-and-lug.webp",
+  "sequence": "bridge",
+  "timeSeconds": 1.6667
+ },
+ {
+  "key": "sequences/bridge/11.webp",
+  "url": "/assets/chronos/sequences/bridge/11.webp",
+  "kind": "sequence-frame",
+  "format": "webp",
+  "bytes": 23222,
+  "sha256": "67e9c294f8da21deb55ff28643cde16b19261abb2da67a030fd8063214be51c9",
+  "focalPoint": [
+   0.4733086939364114,
+   0.4648891227138514
+  ],
+  "width": 960,
+  "height": 540,
+  "fallback": "materials/strap-and-lug.webp",
+  "sequence": "bridge",
+  "timeSeconds": 1.8333
+ },
+ {
+  "key": "sequences/bridge/12.webp",
+  "url": "/assets/chronos/sequences/bridge/12.webp",
+  "kind": "sequence-frame",
+  "format": "webp",
+  "bytes": 20844,
+  "sha256": "5dd48151612f07592112f2a8c53749eaea0b6e16d827786ff0583b4f0e2b5677",
+  "focalPoint": [
+   0.4719098300562505,
+   0.45859423525312737
+  ],
+  "width": 960,
+  "height": 540,
+  "fallback": "materials/strap-and-lug.webp",
+  "sequence": "bridge",
+  "timeSeconds": 2
+ },
+ {
+  "key": "sequences/bridge/13.webp",
+  "url": "/assets/chronos/sequences/bridge/13.webp",
+  "kind": "sequence-frame",
+  "format": "webp",
+  "bytes": 19070,
+  "sha256": "0509ebb21d1b1c1cf2ef1eae3fba6bda3e583b3f5d7aa7021352795bc38015d1",
+  "focalPoint": [
+   0.470864545423574,
+   0.453890454406083
+  ],
+  "width": 960,
+  "height": 540,
+  "fallback": "materials/strap-and-lug.webp",
+  "sequence": "bridge",
+  "timeSeconds": 2.1667
+ },
+ {
+  "key": "sequences/bridge/14.webp",
+  "url": "/assets/chronos/sequences/bridge/14.webp",
+  "kind": "sequence-frame",
+  "format": "webp",
+  "bytes": 18184,
+  "sha256": "bcfbf4217157584fbb2ce04f6d6b3913ba245b1641326d435f810e079fd664db",
+  "focalPoint": [
+   0.4702185239926619,
+   0.45098335796697875
+  ],
+  "width": 960,
+  "height": 540,
+  "fallback": "materials/strap-and-lug.webp",
+  "sequence": "bridge",
+  "timeSeconds": 2.3333
+ },
+ {
+  "key": "sequences/bridge/15.webp",
+  "url": "/assets/chronos/sequences/bridge/15.webp",
+  "kind": "sequence-frame",
+  "format": "webp",
+  "bytes": 17994,
+  "sha256": "6dbbc0b7d86b9fdda2444c3759293e2dc4bed1db25d563365086f57d5b7c1d2c",
+  "focalPoint": [
+   0.47,
+   0.45
+  ],
+  "width": 960,
+  "height": 540,
+  "fallback": "materials/strap-and-lug.webp",
+  "sequence": "bridge",
+  "timeSeconds": 2.5
  },
  {
   "key": "sequences/craft/00.webp",
@@ -1876,6 +2372,312 @@ export const MANIFEST: readonly RawAsset[] = [
   "timeSeconds": 3.4583
  },
  {
+  "key": "sequences/sapphire/00.webp",
+  "url": "/assets/chronos/sequences/sapphire/00.webp",
+  "kind": "sequence-frame",
+  "format": "webp",
+  "bytes": 30268,
+  "sha256": "d8691a025c2e4a279e5d3e4ae20c6d8bea1bb6b4ee4ae932d37c22dfb0efe92e",
+  "focalPoint": [
+   0.702,
+   0.535
+  ],
+  "width": 1152,
+  "height": 648,
+  "fallback": "movement/heart-macro.webp",
+  "sequence": "sapphire",
+  "timeSeconds": 0
+ },
+ {
+  "key": "sequences/sapphire/01.webp",
+  "url": "/assets/chronos/sequences/sapphire/01.webp",
+  "kind": "sequence-frame",
+  "format": "webp",
+  "bytes": 30332,
+  "sha256": "0bda711e4aa65f731849aa57f2cdde3b971416872b8c5967c7b35dbff62c1096",
+  "focalPoint": [
+   0.700450552071235,
+   0.5347871637460488
+  ],
+  "width": 1152,
+  "height": 648,
+  "fallback": "movement/heart-macro.webp",
+  "sequence": "sapphire",
+  "timeSeconds": 0.1471
+ },
+ {
+  "key": "sequences/sapphire/02.webp",
+  "url": "/assets/chronos/sequences/sapphire/02.webp",
+  "kind": "sequence-frame",
+  "format": "webp",
+  "bytes": 30982,
+  "sha256": "d82edf54fd7f18fec9104220ac0a1015e5f230669b3681ca6f1057b70f76d0a5",
+  "focalPoint": [
+   0.6958549728757963,
+   0.5341559028675544
+  ],
+  "width": 1152,
+  "height": 648,
+  "fallback": "movement/heart-macro.webp",
+  "sequence": "sapphire",
+  "timeSeconds": 0.2941
+ },
+ {
+  "key": "sequences/sapphire/03.webp",
+  "url": "/assets/chronos/sequences/sapphire/03.webp",
+  "kind": "sequence-frame",
+  "format": "webp",
+  "bytes": 31896,
+  "sha256": "c89444e1ebb2035b64513024f5f307e3c7887494634375cd17cbef547b1cab0c",
+  "focalPoint": [
+   0.6883697593513949,
+   0.5331277141966202
+  ],
+  "width": 1152,
+  "height": 648,
+  "fallback": "movement/heart-macro.webp",
+  "sequence": "sapphire",
+  "timeSeconds": 0.4412
+ },
+ {
+  "key": "sequences/sapphire/04.webp",
+  "url": "/assets/chronos/sequences/sapphire/04.webp",
+  "kind": "sequence-frame",
+  "format": "webp",
+  "bytes": 33800,
+  "sha256": "f48490c3e605dc2c34e73555622f86a391d35dc91c453703ce71b7f2909525b4",
+  "focalPoint": [
+   0.67824981146708,
+   0.5317376114652582
+  ],
+  "width": 1152,
+  "height": 648,
+  "fallback": "movement/heart-macro.webp",
+  "sequence": "sapphire",
+  "timeSeconds": 0.5882
+ },
+ {
+  "key": "sequences/sapphire/05.webp",
+  "url": "/assets/chronos/sequences/sapphire/05.webp",
+  "kind": "sequence-frame",
+  "format": "webp",
+  "bytes": 37878,
+  "sha256": "e3e18edfce25f09818d554adf1d79cb5304e5eb55daa54e2ff15c85acfc58eb2",
+  "focalPoint": [
+   0.6658397519105123,
+   0.5300329329547407
+  ],
+  "width": 1152,
+  "height": 648,
+  "fallback": "movement/heart-macro.webp",
+  "sequence": "sapphire",
+  "timeSeconds": 0.7353
+ },
+ {
+  "key": "sequences/sapphire/06.webp",
+  "url": "/assets/chronos/sequences/sapphire/06.webp",
+  "kind": "sequence-frame",
+  "format": "webp",
+  "bytes": 42334,
+  "sha256": "1daf2b03fee6701d85d7727488444349b9f62720e739c9b24a54cb94e09136a8",
+  "focalPoint": [
+   0.651562190375665,
+   0.5280717294472067
+  ],
+  "width": 1152,
+  "height": 648,
+  "fallback": "movement/heart-macro.webp",
+  "sequence": "sapphire",
+  "timeSeconds": 0.8824
+ },
+ {
+  "key": "sequences/sapphire/07.webp",
+  "url": "/assets/chronos/sequences/sapphire/07.webp",
+  "kind": "sequence-frame",
+  "format": "webp",
+  "bytes": 49498,
+  "sha256": "c77f9a4282d494e18fde55d6b094b5804781486406e48b322f61cba80f2117e8",
+  "focalPoint": [
+   0.6359033320965596,
+   0.5259207873759011
+  ],
+  "width": 1152,
+  "height": 648,
+  "fallback": "movement/heart-macro.webp",
+  "sequence": "sapphire",
+  "timeSeconds": 1.0294
+ },
+ {
+  "key": "sequences/sapphire/08.webp",
+  "url": "/assets/chronos/sequences/sapphire/08.webp",
+  "kind": "sequence-frame",
+  "format": "webp",
+  "bytes": 57644,
+  "sha256": "0480fbf3adc10f0833a979a683ae35460436b6ffb138a66e3d660897947903e8",
+  "focalPoint": [
+   0.6193964207111604,
+   0.5236533544932913
+  ],
+  "width": 1152,
+  "height": 648,
+  "fallback": "movement/heart-macro.webp",
+  "sequence": "sapphire",
+  "timeSeconds": 1.1765
+ },
+ {
+  "key": "sequences/sapphire/09.webp",
+  "url": "/assets/chronos/sequences/sapphire/09.webp",
+  "kind": "sequence-frame",
+  "format": "webp",
+  "bytes": 63598,
+  "sha256": "15aae6c35ad1fe87e497a5b0aeffade99143c6df159ef990c4607144908ca148",
+  "focalPoint": [
+   0.6026035792888396,
+   0.5213466455067087
+  ],
+  "width": 1152,
+  "height": 648,
+  "fallback": "movement/heart-macro.webp",
+  "sequence": "sapphire",
+  "timeSeconds": 1.3235
+ },
+ {
+  "key": "sequences/sapphire/10.webp",
+  "url": "/assets/chronos/sequences/sapphire/10.webp",
+  "kind": "sequence-frame",
+  "format": "webp",
+  "bytes": 68514,
+  "sha256": "cfa1c0daf4ee37657a4a09b79379f9bbefb5146aa1737d0d2294e1cd17d785fb",
+  "focalPoint": [
+   0.5860966679034405,
+   0.519079212624099
+  ],
+  "width": 1152,
+  "height": 648,
+  "fallback": "movement/heart-macro.webp",
+  "sequence": "sapphire",
+  "timeSeconds": 1.4706
+ },
+ {
+  "key": "sequences/sapphire/11.webp",
+  "url": "/assets/chronos/sequences/sapphire/11.webp",
+  "kind": "sequence-frame",
+  "format": "webp",
+  "bytes": 72634,
+  "sha256": "f864564e466d70f7bef2186eb2adecb24cbe550a50ac29f784b5810e45a52b33",
+  "focalPoint": [
+   0.570437809624335,
+   0.5169282705527933
+  ],
+  "width": 1152,
+  "height": 648,
+  "fallback": "movement/heart-macro.webp",
+  "sequence": "sapphire",
+  "timeSeconds": 1.6176
+ },
+ {
+  "key": "sequences/sapphire/12.webp",
+  "url": "/assets/chronos/sequences/sapphire/12.webp",
+  "kind": "sequence-frame",
+  "format": "webp",
+  "bytes": 72772,
+  "sha256": "ce19dfcd16f7a49810e0266757e57847dcfcead2a5615f91a826a432d21e6ba3",
+  "focalPoint": [
+   0.5561602480894877,
+   0.5149670670452593
+  ],
+  "width": 1152,
+  "height": 648,
+  "fallback": "movement/heart-macro.webp",
+  "sequence": "sapphire",
+  "timeSeconds": 1.7647
+ },
+ {
+  "key": "sequences/sapphire/13.webp",
+  "url": "/assets/chronos/sequences/sapphire/13.webp",
+  "kind": "sequence-frame",
+  "format": "webp",
+  "bytes": 73702,
+  "sha256": "b7bd1ac4019085a9a689799d030e53cc2dad2986f84120f423ef1007ff8a0534",
+  "focalPoint": [
+   0.54375018853292,
+   0.5132623885347418
+  ],
+  "width": 1152,
+  "height": 648,
+  "fallback": "movement/heart-macro.webp",
+  "sequence": "sapphire",
+  "timeSeconds": 1.9118
+ },
+ {
+  "key": "sequences/sapphire/14.webp",
+  "url": "/assets/chronos/sequences/sapphire/14.webp",
+  "kind": "sequence-frame",
+  "format": "webp",
+  "bytes": 68872,
+  "sha256": "de5cabee77485479f79762beff8cbeacb923252fbd0983a92e066ffc9e59b0fa",
+  "focalPoint": [
+   0.5336302406486051,
+   0.5118722858033798
+  ],
+  "width": 1152,
+  "height": 648,
+  "fallback": "movement/heart-macro.webp",
+  "sequence": "sapphire",
+  "timeSeconds": 2.0588
+ },
+ {
+  "key": "sequences/sapphire/15.webp",
+  "url": "/assets/chronos/sequences/sapphire/15.webp",
+  "kind": "sequence-frame",
+  "format": "webp",
+  "bytes": 67756,
+  "sha256": "25de5ce1d13e53c41ac5dff7a46c1d32481d6c048322af8e49255e4d07b465de",
+  "focalPoint": [
+   0.5261450271242036,
+   0.5108440971324456
+  ],
+  "width": 1152,
+  "height": 648,
+  "fallback": "movement/heart-macro.webp",
+  "sequence": "sapphire",
+  "timeSeconds": 2.2059
+ },
+ {
+  "key": "sequences/sapphire/16.webp",
+  "url": "/assets/chronos/sequences/sapphire/16.webp",
+  "kind": "sequence-frame",
+  "format": "webp",
+  "bytes": 67252,
+  "sha256": "31ceaa39fd35af0a846c9259bfb6a4bb56f809ed75ed21e3966cb7ec1c5b6d19",
+  "focalPoint": [
+   0.521549447928765,
+   0.5102128362539512
+  ],
+  "width": 1152,
+  "height": 648,
+  "fallback": "movement/heart-macro.webp",
+  "sequence": "sapphire",
+  "timeSeconds": 2.3529
+ },
+ {
+  "key": "sequences/sapphire/17.webp",
+  "url": "/assets/chronos/sequences/sapphire/17.webp",
+  "kind": "sequence-frame",
+  "format": "webp",
+  "bytes": 67750,
+  "sha256": "14e4ce2b2405c9092be6edc145907d6481c25ffd9813cced7dba57dca60e99da",
+  "focalPoint": [
+   0.52,
+   0.51
+  ],
+  "width": 1152,
+  "height": 648,
+  "fallback": "movement/heart-macro.webp",
+  "sequence": "sapphire",
+  "timeSeconds": 2.5
+ },
+ {
   "key": "textures/heart-macro-depth.png",
   "url": "/assets/chronos/textures/heart-macro-depth.png",
   "kind": "texture",
@@ -2180,6 +2982,24 @@ export const MANIFEST: readonly RawAsset[] = [
   "poster": "engineering/layers.webp"
  },
  {
+  "key": "video/origin-cut-mobile.mp4",
+  "url": "/assets/chronos/video/origin-cut-mobile.mp4",
+  "kind": "video",
+  "format": "mp4",
+  "bytes": 449626,
+  "sha256": "14932fd3d0303276fbb868a6b42cfd7bc64334c2faa8c14af19fdf1859097215",
+  "focalPoint": [
+   0.67,
+   0.633
+  ],
+  "width": 540,
+  "height": 960,
+  "fps": 24,
+  "durationS": 3.5,
+  "fallback": "mobile/origin-cut.webp",
+  "poster": "mobile/origin-cut.webp"
+ },
+ {
   "key": "video/origin-mobile.mp4",
   "url": "/assets/chronos/video/origin-mobile.mp4",
   "kind": "video",
@@ -2214,7 +3034,7 @@ export const MANIFEST: readonly RawAsset[] = [
   "durationS": 3.5,
   "fallback": "hero/origin-desktop.webp",
   "poster": "hero/origin-desktop.webp",
-  "mobile": "video/origin-mobile.mp4"
+  "mobile": "video/origin-cut-mobile.mp4"
  },
  {
   "key": "video/origin.webm",
@@ -2233,6 +3053,6 @@ export const MANIFEST: readonly RawAsset[] = [
   "durationS": 3.5,
   "fallback": "hero/origin-desktop.webp",
   "poster": "hero/origin-desktop.webp",
-  "mobile": "video/origin-mobile.mp4"
+  "mobile": "video/origin-cut-mobile.mp4"
  }
 ];

@@ -12,8 +12,8 @@ export interface RawAsset {
 export interface Asset extends Omit<RawAsset, 'key' | 'focalPoint' | 'fallback' | 'poster' | 'mobile'> {
   key: AssetKey; focalPoint: [number, number]; fallback?: AssetKey; poster?: AssetKey; mobile?: AssetKey;
 }
-export type SequenceId = 'origin' | 'heart' | 'craft' | 'layers' | 'final';
-export interface SequenceAsset { id: SequenceId; frames: Asset[]; width: 960; height: 540 }
+export type SequenceId = 'origin' | 'heart' | 'craft' | 'layers' | 'final' | 'sapphire' | 'bridge';
+export interface SequenceAsset { id: SequenceId; frames: Asset[]; width: number; height: number }
 export interface VideoSource { mp4: Asset; webm?: Asset; poster: Asset; mobile?: { mp4: Asset; poster?: Asset } }
 
 export type CaseId = 'obsidian' | 'titanium' | 'champagne';
@@ -46,7 +46,11 @@ export function sequence(id: SequenceId): SequenceAsset {
     .filter((a) => (a as Asset & { sequence?: string }).sequence === id)
     .sort((x, y) => x.key.localeCompare(y.key));
   if (!frames.length) throw new Error(`Unknown sequence: ${id}`);
-  return { id, frames, width: 960, height: 540 };
+  const { width, height } = frames[0]!;
+  if (!width || !height || frames.some((frame) => frame.width !== width || frame.height !== height)) {
+    throw new Error("Inconsistent frame dimensions for " + id);
+  }
+  return { id, frames, width, height };
 }
 
 export function videoSource(id: string): VideoSource {
@@ -61,6 +65,10 @@ export function videoSource(id: string): VideoSource {
     out.mobile = mp ? { mp4: mm, poster: mp } : { mp4: mm };
   }
   return out;
+}
+
+export function inspectionImage(c: Configuration): Asset {
+  return asset(`inspection/${c.caseId}-${c.strapId}-${c.view}.webp`);
 }
 
 export function configuratorImage(c: Configuration): Asset {

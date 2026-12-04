@@ -28,7 +28,7 @@ export function useScene(
 
   useEffect(() => {
     const scope = ref.current;
-    if (!scope || !hydrated) return;
+    if (!scope || !hydrated || reducedMotion) return;
     let disposed = false;
     const cleanups: Array<() => void> = [];
     let revert: (() => void) | undefined;
@@ -51,8 +51,8 @@ export function useScene(
         };
       });
       revert = () => mm.revert();
-      refreshScroll(150); // layout changed (data-motion) after every scene had a chance to build
-    });
+      refreshScroll(150); // Wait until the scenes have set their layout.
+    }).catch(() => { /* The prerendered layout remains available. */ });
 
     return () => {
       disposed = true;

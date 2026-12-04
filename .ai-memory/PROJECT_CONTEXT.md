@@ -1,11 +1,11 @@
 # Project Context — CHRONOS ÉON 01
 - Memory schema: 2.0
-- Updated: 2026-12-01 America/Argentina/Buenos_Aires
-- Last agent: Claude Code (Opus 5.5, planning CHRONOS-PLAN-01)
-- Git: no Git metadata present in the working directory (authorization pending, ADR-18).
-- Evidence freshness: Codex media verified at delivery; Opus re-inspected key assets on 2026-12-01.
+- Updated: 2026-12-03 America/Argentina/Buenos_Aires
+- Last agent: Codex (CHRONOS-CUT-02)
+- Git: branch `main`, baseline `5ee3b3c93026756dc766fddb29540c8ec8028f2b` matched `origin/main` before the Director’s Cut. The new work is local.
+- Current entry points: [README](../README.md), [Director’s Cut evidence](../docs/visual-review/directors-cut/REVIEW.md) and [latest checkpoint](handoffs/LATEST_HANDOFF.md).
 
-## Web experience plan (PROPOSED, not implemented)
+## Initial web experience plan (historical)
 - Entry point: [SONNET_HANDOFF](../docs/planning/SONNET_HANDOFF.md) · index [MASTER_PLAN](../docs/planning/MASTER_PLAN.md).
 - Stack (published versions checked on npm, not installed): Next 16.4.6 static export, React 19.3.1, TS 6.0.3, Tailwind 4.3.5, GSAP 3.15.1 (ScrollTrigger, SplitText, DrawSVG), WebGL2 custom shader, Three 0.187 / R3F 9.8.2 / Drei 10.7.9 only if gate G-3D passes, Vitest 5.1.2, Playwright 1.65.2, axe 4.14.1.
 - Asset reality: stylized CGI; videos 1152×648; sequences 960×540; GLB has no textures; heart-macro-mask is blank. Upscale rule ADR-16.
@@ -34,3 +34,8 @@ Read the [Claude handoff](../docs/production/CLAUDE_HANDOFF.md) and [latest chec
 
 ## Status 2026-12-02
 Implementation complete (phases 0-9). Deviations and gates: see docs/planning/DECISION_LOG.md ADR-19..23. G-HERO GO, G-3D NO-GO (RF-07 BLOCKED). Final dependencies: next 16.4.6, react 19.3.1, gsap 3.15.1, typescript 6.0.3, tailwind 4.3.5, vitest 5.1.2, @playwright/test 1.65.2, @axe-core/playwright 4.14.1, jsdom, @testing-library/{react,user-event}; removed @gsap/react and clsx. See handoffs/LATEST_HANDOFF.md.
+
+## Status 2026-12-03
+
+- The Director’s Cut delivers registered lighting, an 18-render camera passage, and a per-configuration material inspection. It uses the existing stack and a total of 172 public assets, including 34 added files. See the [session](sessions/CHRONOS-CUT-02.md).
+- The launch still, reduced-motion layout, recovery from missing media, and static page are functional independently. The CTA needs author information. G-3D requires a new fidelity and GPU review before enabling a live viewer.

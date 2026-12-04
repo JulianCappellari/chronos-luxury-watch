@@ -5,6 +5,7 @@ interface Props {
   src: string;
   /** Portrait asset key used below 768px. */
   mobileSrc?: string;
+  mobileCompact?: string;
   alt: string;
   priority?: boolean;
   className?: string;
@@ -16,14 +17,15 @@ interface Props {
 }
 
 /** Server-renderable <picture> with explicit dimensions (no CLS) and focal-point object-position. */
-export function ResponsivePoster({ src, mobileSrc, alt, priority, className, scalePolicy = 'open', sizes, style, decorative }: Props) {
+export function ResponsivePoster({ src, mobileSrc, mobileCompact, alt, priority, className, scalePolicy = 'open', sizes, style, decorative }: Props) {
   const d = asset(src);
   const m = mobileSrc ? asset(mobileSrc) : undefined;
   const pos = `${(d.focalPoint[0] * 100).toFixed(1)}% ${(d.focalPoint[1] * 100).toFixed(1)}%`;
+  const compact = mobileCompact ? asset(mobileCompact) : undefined;
   const mpos = m ? `${(m.focalPoint[0] * 100).toFixed(1)}% ${(m.focalPoint[1] * 100).toFixed(1)}%` : pos;
   return (
     <picture>
-      {m && <source media="(max-width: 767px)" srcSet={m.url} width={m.width} height={m.height} sizes={sizes} />}
+      {m && <source media="(max-width: 767px)" srcSet={compact ? `${compact.url} ${compact.width}w, ${m.url} ${m.width}w` : m.url} width={m.width} height={m.height} sizes={compact ? "100vw" : sizes} />}
       <img
         src={d.url}
         width={d.width}
@@ -35,7 +37,7 @@ export function ResponsivePoster({ src, mobileSrc, alt, priority, className, sca
         data-pos={pos}
         data-pos-mobile={mpos}
         style={{ objectPosition: pos, ...style }}
-        decoding={priority ? 'sync' : 'async'}
+        decoding="async"
         loading={priority ? 'eager' : 'lazy'}
         fetchPriority={priority ? 'high' : 'auto'}
       />

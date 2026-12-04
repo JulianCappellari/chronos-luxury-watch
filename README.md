@@ -1,6 +1,6 @@
 # CHRONOS ÉON 01 — Time Redefined
 
-Experiencia web cinematográfica de una página para **CHRONOS ÉON 01**, un reloj mecánico ficticio. Los recursos son CGI original (138 archivos en `public/assets/chronos/`, producidos por Codex y **no modificados**). El calibre C01 es **conceptual**: nada de esta web afirma precisión, reserva de marcha ni funcionamiento real.
+Experiencia web cinematográfica de una página para **CHRONOS ÉON 01**, un reloj mecánico ficticio. Los recursos son CGI original (172 archivos en `public/assets/chronos/`, incluidos los nuevos renders del Director’s Cut). El calibre C01 es **conceptual**: nada de esta web afirma precisión, reserva de marcha ni funcionamiento real.
 
 Concepto «MERIDIAN»: una franja de luz recorre la película; donde toca, el tiempo se vuelve visible.
 
@@ -52,6 +52,10 @@ Next.js `output: 'export'` · Tailwind 4 con CSS propio · GSAP único motor DOM
 - Pruebas con Chromium y GPU por software: no hay medición en GPU real, Safari/Firefox ni dispositivos físicos.
 - El CTA del autor está deshabilitado hasta definir `SITE.authorName` y `SITE.contactUrl` en `src/content/site.ts`.
 - Despliegue no realizado. Para publicar: servir `out/` con las cabeceras de `out/_headers` (tras `npm run csp`).
+
+## Director’s Cut
+
+[Dirección creativa y criterios](docs/planning/DIRECTORS_CUT.md) · [Revisión, comparativas y vídeo](docs/visual-review/directors-cut/REVIEW.md). Las tomas nuevas se pueden regenerar con `python production/chronos/directors_cut.py` y `python production/chronos/verify.py`. La inspección conserva las vistas del catálogo y añade tomas de detalle bajo demanda.
 
 ## Créditos
 

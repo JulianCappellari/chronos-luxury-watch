@@ -1,40 +1,38 @@
 'use client';
-import { useCallback, useEffect, useReducer, useRef, useState } from 'react';
+import { useCallback, useEffect, useReducer, useState } from 'react';
 import { configuratorImage } from '@/lib/assets/assets';
 import { hasConfigParams, parseConfig, serializeConfig, shareUrl } from '@/lib/config-url';
-import { configuratorReducer, initialState, same, type ConfiguratorAction } from './configurator.reducer';
+import { configuratorReducer, initialState, type ConfiguratorAction } from './configurator.reducer';
 import { COPY } from '@/content/copy';
 import type { Configuration } from '@/content/variants';
 
 const cache = new Map<string, Promise<void>>();
 
 /** Decode an image once; resolves when it can be painted without flashing. */
-export function preloadConfig(c: Configuration, signal?: { cancelled: boolean }): Promise<void> {
-  const url = configuratorImage(c).url;
+export function preloadPlate(url: string): Promise<void> {
   if (!cache.has(url)) {
     const p = new Promise<void>((resolve, reject) => {
       const img = new Image();
       img.decoding = 'async';
-      img.onload = () => (img.decode ? img.decode().then(() => resolve(), () => resolve()) : resolve());
+      img.onload = () => (img.decode ? img.decode().then(() => resolve(), reject) : resolve());
       img.onerror = () => reject(new Error(`failed ${url}`));
       img.src = url;
     });
     cache.set(url, p);
     p.catch(() => cache.delete(url)); // allow retry
   }
-  void signal;
   return cache.get(url)!;
 }
 
+const preloadConfig = (c: Configuration) => preloadPlate(configuratorImage(c).url);
+
 export function useConfigurator() {
   const [state, dispatch] = useReducer(configuratorReducer, undefined, () => initialState());
-  const [linkFallback, setLinkFallback] = useState<string | null>(null);
-  const hydrated = useRef(false);
+  const [manualLink, setManualLink] = useState(false);
 
   // Hydrate from the URL once (client only). Invalid values silently fall back to defaults.
   useEffect(() => {
     if (hasConfigParams(window.location.search)) dispatch({ type: 'hydrate', config: parseConfig(window.location.search) });
-    hydrated.current = true;
     // Warm the cache with the initial view and its reverse, but only once the chapter is about to be seen.
     const c = parseConfig(window.location.search);
     const el = document.getElementById('make-time-yours');
@@ -82,13 +80,14 @@ export function useConfigurator() {
     const url = shareUrl(state.shown, window.location);
     try {
       await navigator.clipboard.writeText(url);
-      setLinkFallback(null);
+      setManualLink(false);
       dispatch({ type: 'announce', text: COPY.configurator.copied });
     } catch {
-      setLinkFallback(url); // Clipboard unavailable/denied: show a selectable field
+      setManualLink(true);
     }
   }, [state.shown]);
 
   const act = useCallback((a: ConfiguratorAction) => dispatch(a), []);
-  return { state, act, prefetch, copyLink, linkFallback, same };
+  const linkFallback = manualLink ? shareUrl(state.shown, window.location) : null;
+  return { state, act, prefetch, copyLink, linkFallback };
 }

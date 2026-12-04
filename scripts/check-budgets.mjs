@@ -24,7 +24,8 @@ const css = refs(/<link[^>]+href="([^"]+\.css)"/g);
 const size = (urls) =>
   urls.reduce((sum, u) => {
     const f = join(OUT, u.replace(/^\//, ''));
-    return sum + (existsSync(f) ? gz(readFileSync(f)) : 0);
+    if (!existsSync(f)) throw new Error(`Missing asset referenced by the export: ${u}`);
+    return sum + gz(readFileSync(f));
   }, 0);
 
 const result = { firstLoadJsGz: size(js), cssGz: size(css), htmlGz: gz(html) };

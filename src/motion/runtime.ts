@@ -5,7 +5,10 @@ let mod: GsapModule | null = null;
 let loading: Promise<GsapModule> | null = null;
 
 export function loadGsap(): Promise<GsapModule> {
-  loading ??= import('./gsap').then((m) => (mod = m));
+  loading ??= import('./gsap').then((m) => (mod = m)).catch((error: unknown) => {
+    loading = null;
+    throw error;
+  });
   return loading;
 }
 

@@ -6,9 +6,9 @@ import type { CaseId, SequenceId, StrapId, ViewId } from '@/lib/assets/assets';
 import { parseRange } from '../../scripts/range.mjs';
 
 describe('asset manifest', () => {
-  it('has 138 entries and every file exists on disk', () => {
+  it('has all 188 entries and every file exists on disk', () => {
     const all = allAssets();
-    expect(all).toHaveLength(138);
+    expect(all).toHaveLength(188);
     for (const a of all) expect(existsSync(join('public', a.url)), a.url).toBe(true);
   });
   it('every fallback/poster/mobile reference resolves', () => {
@@ -23,7 +23,7 @@ describe('asset manifest', () => {
         for (const view of views) expect(configuratorImage({ caseId, strapId, view }).url).toContain(`${caseId}-${strapId}-${view}`);
   });
   it('sequences have expected frame counts, ordered by time', () => {
-    const expected: Record<SequenceId, number> = { origin: 15, heart: 12, craft: 11, layers: 20, final: 14 };
+    const expected: Record<SequenceId, number> = { origin: 15, heart: 12, craft: 11, layers: 20, final: 14, sapphire: 18, bridge: 16 };
     for (const [id, n] of Object.entries(expected) as [SequenceId, number][]) {
       const s = sequence(id);
       expect(s.frames).toHaveLength(n);
@@ -35,7 +35,7 @@ describe('asset manifest', () => {
     const v = videoSource('origin');
     expect(v.mp4.format).toBe('mp4');
     expect(v.webm?.format).toBe('webm');
-    expect(v.mobile?.mp4.key).toBe('video/origin-mobile.mp4');
+    expect(v.mobile?.mp4.key).toBe('video/origin-cut-mobile.mp4');
   });
 });
 

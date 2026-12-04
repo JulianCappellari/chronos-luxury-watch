@@ -1,6 +1,6 @@
 # Manifiesto técnico
 
-**138 recursos · 21.58 MiB** en disco. La transferencia de página depende de la selección y la carga diferida.
+**188 recursos · 24.24 MiB** en disco. La transferencia de página depende de la selección y la carga diferida.
 
 El [manifiesto JSON](ASSET_MANIFEST.json) registra bytes, SHA-256, dimensiones, procedencia, permiso de uso, punto focal y alternativas por archivo.
 
@@ -26,7 +26,20 @@ El [manifiesto JSON](ASSET_MANIFEST.json) registra bytes, SHA-256, dimensiones, 
 | hero/final-desktop.webp | 71.9 KiB | 1920 × 1080 · WEBP | hero/final-desktop-compact.webp |
 | hero/origin-desktop-compact.webp | 20.0 KiB | 960 × 540 · WEBP | — |
 | hero/origin-desktop.webp | 84.1 KiB | 1920 × 1080 · WEBP | hero/origin-desktop-compact.webp |
+| hero/origin-registered-dark.webp | 25.3 KiB | 1440 × 810 · WEBP | hero/origin-desktop.webp |
 | hero/origin-silhouette.webp | 28.0 KiB | 1440 × 810 · WEBP | hero/origin-desktop.webp |
+| inspection/champagne-carbon-back.webp | 66.5 KiB | 900 × 1080 · WEBP | configurator/champagne-carbon-back.webp |
+| inspection/champagne-carbon-front.webp | 73.5 KiB | 900 × 1080 · WEBP | configurator/champagne-carbon-front.webp |
+| inspection/champagne-umber-back.webp | 68.4 KiB | 900 × 1080 · WEBP | configurator/champagne-umber-back.webp |
+| inspection/champagne-umber-front.webp | 76.3 KiB | 900 × 1080 · WEBP | configurator/champagne-umber-front.webp |
+| inspection/obsidian-carbon-back.webp | 60.0 KiB | 900 × 1080 · WEBP | configurator/obsidian-carbon-back.webp |
+| inspection/obsidian-carbon-front.webp | 71.0 KiB | 900 × 1080 · WEBP | configurator/obsidian-carbon-front.webp |
+| inspection/obsidian-umber-back.webp | 62.5 KiB | 900 × 1080 · WEBP | configurator/obsidian-umber-back.webp |
+| inspection/obsidian-umber-front.webp | 74.6 KiB | 900 × 1080 · WEBP | configurator/obsidian-umber-front.webp |
+| inspection/titanium-carbon-back.webp | 61.7 KiB | 900 × 1080 · WEBP | configurator/titanium-carbon-back.webp |
+| inspection/titanium-carbon-front.webp | 70.0 KiB | 900 × 1080 · WEBP | configurator/titanium-carbon-front.webp |
+| inspection/titanium-umber-back.webp | 64.5 KiB | 900 × 1080 · WEBP | configurator/titanium-umber-back.webp |
+| inspection/titanium-umber-front.webp | 73.6 KiB | 900 × 1080 · WEBP | configurator/titanium-umber-front.webp |
 | materials/bezel-and-sapphire.webp | 69.0 KiB | 1500 × 950 · WEBP | — |
 | materials/buckle.webp | 45.4 KiB | 1400 × 900 · WEBP | — |
 | materials/crown-titanium.webp | 104.7 KiB | 1500 × 950 · WEBP | — |
@@ -34,9 +47,11 @@ El [manifiesto JSON](ASSET_MANIFEST.json) registra bytes, SHA-256, dimensiones, 
 | materials/strap-and-lug.webp | 85.3 KiB | 1500 × 950 · WEBP | — |
 | mobile/final-portrait-compact.webp | 19.5 KiB | 540 × 720 · WEBP | — |
 | mobile/final-portrait.webp | 60.7 KiB | 900 × 1200 · WEBP | mobile/final-portrait-compact.webp |
+| mobile/origin-cut-compact.webp | 30.3 KiB | 540 × 960 · WEBP | — |
+| mobile/origin-cut.webp | 87.4 KiB | 900 × 1600 · WEBP | mobile/origin-cut-compact.webp |
 | mobile/origin-portrait-compact.webp | 22.0 KiB | 540 × 720 · WEBP | — |
 | mobile/origin-portrait.webp | 68.7 KiB | 900 × 1200 · WEBP | mobile/origin-portrait-compact.webp |
-| movement/heart-macro.webp | 153.4 KiB | 1600 × 1000 · WEBP | — |
+| movement/heart-macro.webp | 153.9 KiB | 1600 × 1000 · WEBP | — |
 | movement/rear-bridges.webp | 89.6 KiB | 1440 × 920 · WEBP | — |
 | movement/regulator.webp | 129.0 KiB | 1440 × 920 · WEBP | — |
 | movement/train.webp | 117.2 KiB | 1440 × 920 · WEBP | — |
@@ -69,13 +84,14 @@ El [manifiesto JSON](ASSET_MANIFEST.json) registra bytes, SHA-256, dimensiones, 
 | video/heart.webm | 1822.0 KiB | 1152 × 648 · VP9 · 2.6667 s · 24 fps | movement/heart-macro.webp |
 | video/layers.mp4 | 745.2 KiB | 1152 × 648 · H264 · 3.1667 s · 24 fps | engineering/layers.webp |
 | video/layers.webm | 898.2 KiB | 1152 × 648 · VP9 · 3.1667 s · 24 fps | engineering/layers.webp |
+| video/origin-cut-mobile.mp4 | 439.1 KiB | 540 × 960 · H264 · 3.5 s · 24 fps | mobile/origin-cut.webp |
 | video/origin-mobile.mp4 | 652.7 KiB | 540 × 720 · H264 · 3.5 s · 24 fps | mobile/origin-portrait.webp |
 | video/origin.mp4 | 744.4 KiB | 1152 × 648 · H264 · 3.5 s · 24 fps | hero/origin-desktop.webp |
 | video/origin.webm | 787.3 KiB | 1152 × 648 · VP9 · 3.5 s · 24 fps | hero/origin-desktop.webp |
 
 ## Secuencias WebP
 
-960 × 540. Los índices y tiempos de origen por fotograma figuran en el JSON.
+960 × 540 en las secuencias originales. Sapphire usa 1152 × 648. Los índices y tiempos de origen figuran en el JSON.
 
 | Secuencia | Fotogramas | Tamaño (KiB) |
 |---|---:|---:|
@@ -84,6 +100,8 @@ El [manifiesto JSON](ASSET_MANIFEST.json) registra bytes, SHA-256, dimensiones, 
 | sequences/craft/ | 11 | 410.4 |
 | sequences/layers/ | 20 | 360.3 |
 | sequences/final/ | 14 | 271.3 |
+| sequences/sapphire/ | 18 | 944.8 |
+| sequences/bridge/ | 16 | 369.7 |
 
 ## Procedencia y uso
 

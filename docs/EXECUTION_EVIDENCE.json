@@ -141,6 +141,41 @@
       "evidence": "Sólo Chromium emulando viewports y touch; no se usaron dispositivos físicos, Safari ni Firefox."
     }
   ],
+  "director_cut": {
+    "date": "2026-12-03",
+    "base": "5ee3b3c93026756dc766fddb29540c8ec8028f2b",
+    "report": "docs/visual-review/directors-cut/REVIEW.md",
+    "captures": [
+      "docs/visual-review/directors-cut/comparison-desktop.webp",
+      "docs/visual-review/directors-cut/comparison-mobile.webp",
+      "docs/visual-review/directors-cut/sequence-states.webp",
+      "docs/visual-review/directors-cut/fallbacks-and-chapters.webp"
+    ],
+    "motion": "docs/visual-review/directors-cut/motion.mp4",
+    "verified_asset_count": 172,
+    "new_asset_count": 34,
+    "unit_count": 74,
+    "first_load_gzip_kib": { "js": 164.4, "css": 8.6, "html": 10.6 },
+    "chromium_e2e": { "passed_reported": 61, "expected_failures_in_passed_report": 1, "skipped_by_platform": 23, "unexpected_failures": 0 },
+    "mobile_lab": {
+      "viewport": [390, 844],
+      "cpu_slowdown": 4,
+      "rtt_ms": 150,
+      "download_mbps": 1.6,
+      "upload_mbps": 0.75,
+      "base": {
+        "lcp_elements": ["origin lede", "brand wordmark", "origin lede"],
+        "lcp_ms": [8076, 924, 8424],
+        "load_transfer_bytes": [1163946, 944721, 1163946]
+      },
+      "director_cut": {
+        "lcp_element": "origin title",
+        "lcp_ms": [812, 872, 900],
+        "load_transfer_bytes": [351621, 351621, 351621]
+      }
+    },
+    "limitations": ["ScrollTrigger idle callbacks are an expected browser-test failure", "Hardware motion benchmarks, screen reader and browser diversity were not verified"]
+  },
   "limitations": [
     "RF-07 (visor 3D) BLOCKED por el gate G-3D.",
     "Idle rAF: GSAP 3.15.1 ScrollTrigger mantiene un bucle requestAnimationFrame permanente (~115/s medido); el código propio no tiene bucles en reposo. Test marcado como fallo esperado.",

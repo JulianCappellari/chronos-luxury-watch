@@ -44,6 +44,10 @@ export function parseMotionPref(raw: string | null | undefined): MotionPref | nu
   return raw === 'full' || raw === 'reduced' ? raw : null;
 }
 
+export function motionStorage(win: Pick<Window, 'localStorage'>): Storage | null {
+  try { return win.localStorage; } catch { return null; }
+}
+
 export function readMotionPref(storage: Pick<Storage, 'getItem'> | null): MotionPref | null {
   try {
     return parseMotionPref(storage?.getItem(MOTION_KEY));
@@ -94,7 +98,7 @@ export function detectCapabilities(win: Window): Capabilities {
   const webgl2 = detectWebGL2(win.document);
   const deviceMemoryGb = typeof nav.deviceMemory === 'number' ? nav.deviceMemory : null;
   const system = mq('(prefers-reduced-motion: reduce)');
-  const pref = readMotionPref(win.localStorage ?? null);
+  const pref = readMotionPref(motionStorage(win));
   return {
     ...resolveMotion(system, pref),
     systemReducedMotion: system,

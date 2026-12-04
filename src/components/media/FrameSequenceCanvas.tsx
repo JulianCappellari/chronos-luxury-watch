@@ -4,86 +4,128 @@ import type { Asset } from '@/lib/assets/assets';
 import { frameMix } from './mediaState';
 
 export interface SequenceController {
-  /** Draw at progress 0..1 (crossfading between adjacent frames). Cheap: no React render. */
   setProgress: (p: number) => void;
 }
 
 export type SequenceStatus = 'idle' | 'loading' | 'ready' | 'error';
+const FRAME_DOWNLOAD_LIMIT = 3;
 
 interface Props {
   frames: Asset[];
-  /** Start downloading/decoding when true (scene entered N-1). */
   active: boolean;
   controllerRef: Ref<SequenceController>;
   onStatus?: (s: SequenceStatus) => void;
   className?: string;
   label: string;
+  decorative?: boolean;
+  fit?: 'stretch' | 'cover';
+  blend?: boolean;
 }
 
-/** Canvas 2D frame-sequence player. Draws only when setProgress/resize are called (no RAF loop). */
-export function FrameSequenceCanvas({ frames, active, controllerRef, onStatus, className, label }: Props) {
+/** Frame-sequence player that redraws on demand and settles to a single image at rest. */
+export function FrameSequenceCanvas({ frames, active, controllerRef, onStatus, className, label, decorative, fit = 'stretch', blend = true }: Props) {
   const canvas = useRef<HTMLCanvasElement>(null);
   const imgs = useRef<HTMLImageElement[]>([]);
   const progress = useRef(0);
-  const ready = useRef(false);
+  const settleTimer = useRef<number>(0);
+  const settled = useRef(true);
 
-  const draw = () => {
+  function draw() {
     const c = canvas.current;
     const ctx = c?.getContext('2d');
-    if (!c || !ctx || !ready.current) return;
+    if (!c || !ctx || !imgs.current.length) return;
     const { from, to, alpha } = frameMix(progress.current, imgs.current.length);
-    const a = imgs.current[from];
-    const b = imgs.current[to];
-    ctx.globalAlpha = 1;
-    ctx.clearRect(0, 0, c.width, c.height);
-    if (a) ctx.drawImage(a, 0, 0, c.width, c.height);
-    if (b && alpha > 0.001) {
-      ctx.globalAlpha = alpha;
-      ctx.drawImage(b, 0, 0, c.width, c.height);
-      ctx.globalAlpha = 1;
+    const first = imgs.current[(settled.current || !blend) && alpha >= .5 ? to : from];
+    if (!first) return;
+
+    function paint(img: HTMLImageElement, opacity: number) {
+      if (!c || !ctx) return;
+      ctx.globalAlpha = opacity;
+      if (fit === 'cover') {
+        const scale = Math.max(c.width / img.naturalWidth, c.height / img.naturalHeight);
+        const w = img.naturalWidth * scale, h = img.naturalHeight * scale;
+        ctx.drawImage(img, (c.width - w) / 2, (c.height - h) / 2, w, h);
+      } else {
+        ctx.drawImage(img, 0, 0, c.width, c.height);
+      }
     }
-  };
+
+    paint(first, 1);
+    const next = imgs.current[to];
+    if (blend && !settled.current && alpha > .001 && next) paint(next, alpha);
+    ctx.globalAlpha = 1;
+  }
 
   useImperativeHandle(controllerRef, () => ({
-    setProgress: (p: number) => {
+    setProgress(p: number) {
       progress.current = p;
+      if (blend) {
+        settled.current = false;
+        clearTimeout(settleTimer.current);
+        settleTimer.current = window.setTimeout(() => { settled.current = true; draw(); }, 115);
+      }
       draw();
     },
   }));
 
   useEffect(() => {
-    if (!active || ready.current) return;
+    if (!active) return;
+    const target = canvas.current;
+    if (!target) return;
     let cancelled = false;
+    let nextFrame = 0;
+    const pending = new Set<HTMLImageElement>();
+    const loaded: HTMLImageElement[] = [];
+    const cancel = () => {
+      cancelled = true;
+      for (const img of pending) img.removeAttribute('src');
+      pending.clear();
+    };
     onStatus?.('loading');
-    Promise.all(
-      frames.map(async (f) => {
+    const loadFrames = async () => {
+      while (!cancelled && nextFrame < frames.length) {
+        const index = nextFrame++;
         const img = new Image();
         img.decoding = 'async';
-        img.src = f.url;
-        await img.decode();
-        return img;
-      }),
-    )
-      .then((loaded) => {
-        if (cancelled) return;
-        imgs.current = loaded;
-        ready.current = true;
-        onStatus?.('ready');
-        draw();
-      })
-      .catch(() => !cancelled && onStatus?.('error'));
-    return () => {
-      cancelled = true;
+        img.fetchPriority = 'low';
+        pending.add(img);
+        img.src = frames[index]!.url;
+        try {
+          await img.decode();
+          loaded[index] = img;
+        } finally {
+          pending.delete(img);
+        }
+      }
     };
+
+    // Leave connections available for chapter media when a visitor skips ahead.
+    void Promise.all(Array.from({ length: Math.min(FRAME_DOWNLOAD_LIMIT, frames.length) }, loadFrames)).then(() => {
+      if (cancelled) return;
+      imgs.current = loaded;
+      draw();
+      target.dataset.ready = 'true';
+      onStatus?.('ready');
+    }).catch(() => {
+      if (cancelled) return;
+      cancel();
+      onStatus?.('error');
+    });
+    return () => {
+      cancel();
+      imgs.current = [];
+      delete target.dataset.ready;
+    };
+    // Frames and active define the lifetime of the decoding operation.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [active, frames]);
 
-  // Keep the backing store matched to CSS size (DPR capped at 2).
   useEffect(() => {
     const c = canvas.current;
     if (!c) return;
     const resize = () => {
-      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      // Cap both DPR and absolute resolution of the already rasterized source.
+      const dpr = Math.min(window.devicePixelRatio || 1, 1.5, 1600 / Math.max(1, c.clientWidth));
       const w = Math.max(1, Math.round(c.clientWidth * dpr));
       const h = Math.max(1, Math.round(c.clientHeight * dpr));
       if (c.width !== w || c.height !== h) {
@@ -93,10 +135,13 @@ export function FrameSequenceCanvas({ frames, active, controllerRef, onStatus, c
       }
     };
     resize();
-    const ro = new ResizeObserver(resize);
-    ro.observe(c);
-    return () => ro.disconnect();
+    const observer = new ResizeObserver(resize);
+    observer.observe(c);
+    return () => { observer.disconnect(); clearTimeout(settleTimer.current); };
+    // The canvas sizing observer is bound once for each mount.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  return <canvas ref={canvas} className={className} role="img" aria-label={label} />;
+  return <canvas ref={canvas} className={className} role={decorative ? undefined : 'img'} aria-hidden={decorative || undefined}
+    aria-label={decorative ? undefined : label} />;
 }

@@ -29,11 +29,17 @@ export function CinematicVideo({ id, className, playOnEnter = true, labels = DEF
   const [state, dispatch] = useReducer(mediaReducer, 'idle');
   const [src, setSrc] = useState<VideoSource | null>(null);
   const autoplayed = useRef(false);
-  const userPaused = useRef(false);
 
   useEffect(() => {
-    // eslint-disable-next-line react-hooks/set-state-in-effect -- sources are chosen after hydration (SSR renders the poster only)
-    if (hydrated) setSrc(videoSource(id));
+    const el = wrap.current;
+    if (!hydrated || !el) return;
+    const observer = new IntersectionObserver(([entry]) => {
+      if (!entry || entry.intersectionRatio <= 0) return;
+      setSrc(videoSource(id));
+      observer.disconnect();
+    }, { threshold: .01 });
+    observer.observe(el);
+    return () => observer.disconnect();
   }, [hydrated, id]);
 
   useEffect(() => onStateChange?.(state), [state, onStateChange]);
@@ -42,7 +48,7 @@ export function CinematicVideo({ id, className, playOnEnter = true, labels = DEF
     const v = ref.current;
     if (!v) return;
     if (state === 'ended') v.currentTime = 0;
-    userPaused.current = false;
+    autoplayed.current = true;
     dispatch('request-play');
     v.play().catch(() => dispatch('play-rejected'));
   }, [state]);
@@ -55,17 +61,17 @@ export function CinematicVideo({ id, className, playOnEnter = true, labels = DEF
       ([entry]) => {
         const v = ref.current;
         if (!entry || !v) return;
-        if (entry.isIntersecting) {
+        if (entry.intersectionRatio >= .25) {
           if (playOnEnter && !autoplayed.current && !reducedMotion && !saveData) {
             autoplayed.current = true;
             dispatch('request-play');
             v.play().catch(() => dispatch('play-rejected'));
           }
-        } else if (!v.paused) {
+        } else if (!entry.isIntersecting && !v.paused) {
           v.pause();
         }
       },
-      { threshold: 0.25 },
+      { threshold: [0, 0.25] },
     );
     io.observe(el);
     return () => io.disconnect();
@@ -73,7 +79,6 @@ export function CinematicVideo({ id, className, playOnEnter = true, labels = DEF
 
   const mobile = tier === 'mobile' && src?.mobile;
   const mp4 = mobile ? src!.mobile!.mp4 : src?.mp4;
-  const poster = (mobile && src!.mobile!.poster) || src?.poster;
   const label = state === 'error' ? labels.unavailable : state === 'playing' ? labels.pause : state === 'ended' ? labels.replay : labels.play;
 
   return (
@@ -85,12 +90,11 @@ export function CinematicVideo({ id, className, playOnEnter = true, labels = DEF
           muted
           playsInline
           preload="none"
-          poster={poster?.url}
           aria-label={posterAlt}
           width={mp4.width}
           height={mp4.height}
           onLoadedMetadata={() => dispatch('loadedmetadata')}
-          onPlay={() => dispatch('play')}
+          onPlaying={() => dispatch('play')}
           onPause={() => dispatch('pause')}
           onEnded={() => dispatch('ended')}
           onError={() => dispatch('error')}
@@ -104,7 +108,7 @@ export function CinematicVideo({ id, className, playOnEnter = true, labels = DEF
         <button
           type="button"
           className="media-btn"
-          onClick={() => (state === 'playing' ? (userPaused.current = true, ref.current?.pause()) : play())}
+          onClick={() => (state === 'playing' ? ref.current?.pause() : play())}
           disabled={state === 'error' || !src}
           data-state={state}
         >

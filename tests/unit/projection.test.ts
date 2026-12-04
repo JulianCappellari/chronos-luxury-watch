@@ -26,7 +26,7 @@ describe('sapphire stays inside the viewport and inside the poster in 7 viewport
     it(`${vp.w}x${vp.h}`, () => {
       const portrait = vp.w < 768;
       const img = portrait ? ORIGIN_PORTRAIT_SIZE : ORIGIN_DESKTOP_SIZE;
-      const key = portrait ? 'mobile/origin-portrait.webp' : 'hero/origin-desktop.webp';
+      const key = portrait ? 'mobile/origin-cut.webp' : 'hero/origin-desktop.webp';
       const focal = asset(key).focalPoint;
       const s = portrait ? SAPPHIRE_ORIGIN_PORTRAIT : SAPPHIRE_ORIGIN_DESKTOP;
       expect(asset(key).width).toBe(img.w);

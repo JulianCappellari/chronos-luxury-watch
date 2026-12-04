@@ -51,6 +51,8 @@ sealed class Camera
 sealed class Studio
 {
     const int ShadowSize = 1040;
+    static readonly float? ShadowVolume = float.TryParse(Environment.GetEnvironmentVariable("CHRONOS_SHADOW_VOLUME"),
+        NumberStyles.Float, CultureInfo.InvariantCulture, out var volume) ? volume : null;
     const float Tau = MathF.PI * 2;
     static readonly Vector3 Warm = new(1f, .78f, .57f);
     static readonly Vector3 Cold = new(.67f, .82f, 1f);
@@ -125,7 +127,8 @@ sealed class Studio
         var shadowRight = Vector3.Normalize(Vector3.Cross(Vector3.UnitY, key));
         var shadowUp = Vector3.Cross(key, shadowRight);
         // Orient the shadow raster to the same key. Fit a tighter volume for macros.
-        float shadowScale = ShadowSize / (frame.Lens > 3.8f ? 94f : 152f);
+        // CHRONOS_SHADOW_VOLUME (world units across the shadow raster) is an opt-in for close-ups; the default is unchanged.
+        float shadowScale = ShadowSize / (ShadowVolume ?? (frame.Lens > 3.8f ? 94f : 152f));
         var shadow = new float[ShadowSize * ShadowSize];
         Array.Fill(shadow, float.NegativeInfinity);
         Vector2 ShadowXY(Vector3 p)

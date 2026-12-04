@@ -11,6 +11,8 @@ import numpy as np
 from PIL import Image, ImageDraw
 
 from media import FILMS, FPS, STATIC_SHOTS, variants
+from directors_cut import DARK, CLIP, PORTRAIT, records as director_records
+from bridge import records as bridge_records
 from model import make_watch, GROUPS
 from produce import ASSETS, DOCS, MASTER, font, webp, open_frame
 
@@ -165,12 +167,15 @@ def pack():
                 expected.add(rel)
                 seq[rel]=(name,frame,poster)
 
+    added = (director_records() + bridge_records()) if (ASSETS/DARK).exists() else []
+    expected.update(r["path"] for r in added)
+    director_paths = {r["path"] for r in added}
     actual={p.relative_to(ASSETS).as_posix() for p in ASSETS.rglob("*") if p.is_file()}
     assert actual==expected, {"missing":sorted(expected-actual),"extra":sorted(actual-expected)}
     videos={}
     records=[]
     glb={}
-    for rel in sorted(expected):
+    for rel in sorted(expected-director_paths):
         path=ASSETS/rel
         ext=path.suffix
         record={"path":rel,"url":"/assets/chronos/"+rel,"format":ext[1:],"bytes":path.stat().st_size,
@@ -257,6 +262,14 @@ def pack():
         record.update({"provenance":PROVENANCE[kind],"integration":info})
         records.append(record)
 
+    if added:
+        for r in records:
+            if r["path"] in ("video/origin.mp4", "video/origin.webm"):
+                r["mobile"] = CLIP
+            if r["path"] == "hero/origin-desktop.webp":
+                r["mobile"] = PORTRAIT
+        records.extend(added)
+        records.sort(key=lambda r:r["path"])
     for r in records:
         for field in ("fallback","mobile","poster"):
             if field in r and "." in r[field]:
@@ -290,10 +303,12 @@ def measured_markdown(records,total):
         if "fps" in r:
             desc+=f' · {r["seconds"]:g} s · {r["fps"]} fps'
         rows.append(f'| {r["path"]} | {r["bytes"]/1024:.1f} KiB | {dims} · {desc} | {r.get("fallback","—")} |')
-    rows += ["","## Secuencias WebP","","960 × 540. Los índices y tiempos de origen por fotograma figuran en el JSON.",
+    rows += ["","## Secuencias WebP","","960 × 540 en las secuencias originales. Sapphire usa 1152 × 648. Los índices y tiempos de origen figuran en el JSON.",
              "","| Secuencia | Fotogramas | Tamaño (KiB) |","|---|---:|---:|"]
-    for film in ("origin","heart","craft","layers","final"):
+    for film in ("origin","heart","craft","layers","final","sapphire","bridge"):
         files=[r for r in records if r.get("sequence")==film]
+        if not files:
+            continue
         rows.append(f'| sequences/{film}/ | {len(files)} | {sum(x["bytes"] for x in files)/1024:.1f} |')
     rows += ["","## Procedencia y uso","",LICENSE,
              "Se produjeron localmente las imágenes, el modelo, los mapas, los videos y el lettering. Las tipografías de sistema se rasterizaron en las láminas.",

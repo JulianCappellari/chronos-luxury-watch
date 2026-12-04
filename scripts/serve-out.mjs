@@ -60,4 +60,4 @@ createServer((req, res) => {
   res.writeHead(200, { ...base, 'content-length': f.size });
   if (req.method === 'HEAD') { res.end(); return; }
   createReadStream(f.full).pipe(res);
-}).listen(PORT, () => console.log(`serving ${ROOT} on http://localhost:${PORT}`));
+}).listen(PORT, '127.0.0.1', () => console.log(`serving ${ROOT} on http://localhost:${PORT}`));

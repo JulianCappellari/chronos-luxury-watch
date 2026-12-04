@@ -28,7 +28,7 @@ export function buildIris(ctx: SceneContext, { desktop, onProgress }: { desktop:
     vw = stage.clientWidth;
     const vh = stage.clientHeight;
     const portrait = window.innerWidth < 768;
-    const key = portrait ? 'mobile/origin-portrait.webp' : 'hero/origin-desktop.webp';
+    const key = portrait ? 'mobile/origin-cut.webp' : 'hero/origin-desktop.webp';
     const c = projectCircle(portrait ? SAPPHIRE_ORIGIN_PORTRAIT : SAPPHIRE_ORIGIN_DESKTOP, portrait ? ORIGIN_PORTRAIT_SIZE : ORIGIN_DESKTOP_SIZE, { w: vw, h: vh }, asset(key).focalPoint);
     rs = c.r;
     // Farthest viewport corner from the centre guarantees full coverage.
@@ -40,10 +40,13 @@ export function buildIris(ctx: SceneContext, { desktop, onProgress }: { desktop:
 
   const apply = (p: number) => {
     onProgress?.(p);
-    const open = p > 0.001;
+    const image = under.querySelector('img');
+    const open = p > .001 && Boolean(image?.complete && image.naturalWidth);
     stage.dataset.iris = open ? 'on' : 'off';
+    if (!open) p = 0;
     stage.style.setProperty('--iris-r', `${irisRadius(p, rs, rmax).toFixed(1)}px`);
     posterWrap.style.transform = `scale(${irisZoom(p).toFixed(4)})`;
+    stage.style.setProperty('--iris-edge', String(Math.sin(Math.PI * p) * .55));
     // Desktop reframes the macro over the last 20%. Mobile keeps it full-bleed: the stage still scrolls out for one
     // more screen after the pin, so fading to obsidian would leave a full screen of black.
     const q = desktop ? clamp01((p - 0.8) / 0.2) : 0;
@@ -86,12 +89,15 @@ export function buildIris(ctx: SceneContext, { desktop, onProgress }: { desktop:
     },
   });
 
+  const onMacroLoad = () => apply(state.p);
+  under.addEventListener('load', onMacroLoad, true);
   onCleanup(() => {
+    under.removeEventListener('load', onMacroLoad, true);
     tween.scrollTrigger?.kill();
     tween.kill();
     stage.removeAttribute('data-iris');
     delete scope.dataset.motion;
     for (const el of [posterWrap, under, copy, shade]) el?.removeAttribute('style');
-    stage.style.removeProperty('--iris-r');
+    for (const prop of ['--iris-r', '--iris-x', '--iris-y', '--iris-edge']) stage.style.removeProperty(prop);
   });
 }

@@ -12,6 +12,7 @@ export interface ConfiguratorState {
   status: ConfigStatus;
   /** Consecutive load failures for the current selection. */
   failures: number;
+  shownBroken: boolean;
   /** Text for the polite live region. */
   announcement: string;
   /** True once the user changed anything (gates URL writes). */
@@ -26,6 +27,7 @@ export type ConfiguratorAction =
   | { type: 'hydrate'; config: Configuration }
   | { type: 'loaded'; config: Configuration }
   | { type: 'failed'; config: Configuration }
+  | { type: 'broken-shown'; config: Configuration }
   | { type: 'retry' }
   | { type: 'announce'; text: string };
 
@@ -38,6 +40,7 @@ export const initialState = (config: Configuration = DEFAULT_CONFIGURATION): Con
   shown: config,
   status: 'ready',
   failures: 0,
+  shownBroken: false,
   announcement: '',
   touched: false,
 });
@@ -45,7 +48,7 @@ export const initialState = (config: Configuration = DEFAULT_CONFIGURATION): Con
 const choose = (s: ConfiguratorState, selected: Configuration): ConfiguratorState =>
   same(selected, s.selected) && s.status !== 'error'
     ? s
-    : { ...s, selected, status: same(selected, s.shown) ? 'ready' : 'pending', failures: 0, touched: true };
+    : { ...s, selected, status: same(selected, s.shown) && !s.shownBroken ? 'ready' : 'pending', failures: 0, touched: true };
 
 export function configuratorReducer(s: ConfiguratorState, a: ConfiguratorAction): ConfiguratorState {
   switch (a.type) {
@@ -64,12 +67,15 @@ export function configuratorReducer(s: ConfiguratorState, a: ConfiguratorAction)
     case 'loaded':
       // Ignore stale results: the user moved on while this image was decoding.
       if (!same(a.config, s.selected)) return s;
-      return { ...s, shown: a.config, status: 'ready', failures: 0, announcement: s.touched ? describe(a.config) : '' };
+      return { ...s, shown: a.config, status: 'ready', failures: 0, shownBroken: false, announcement: s.touched ? describe(a.config) : '' };
+    case 'broken-shown':
+      if (!same(a.config, s.shown) || s.shownBroken) return s;
+      return { ...s, shownBroken: true, status: s.status === 'pending' ? 'pending' : 'error' };
     case 'failed': {
       if (!same(a.config, s.selected)) return s;
       const failures = s.failures + 1;
       // Second failure: revert the controls to what is actually shown.
-      if (failures >= 2) return { ...s, selected: s.shown, status: 'ready', failures: 0, announcement: COPY.configurator.loadError };
+      if (failures >= 2 && !s.shownBroken) return { ...s, selected: s.shown, status: 'ready', failures: 0, announcement: COPY.configurator.loadError };
       return { ...s, status: 'error', failures };
     }
     case 'retry':

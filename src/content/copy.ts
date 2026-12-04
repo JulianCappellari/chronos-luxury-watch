@@ -42,6 +42,10 @@ export const COPY = {
     ],
     index: 'Material plates',
     videoLabel: 'Play the crafting clip',
+    bridge: {
+      alt: 'The camera pulls back from the strap and lugs to the whole CHRONOS ÉON 01, ready to open along its axis.',
+      caption: 'The camera leaves the strap and lug, and the watch is ready to open along one axis.',
+    },
   },
   precision: {
     overline: '04 — BEYOND PRECISION',
@@ -56,8 +60,12 @@ export const COPY = {
       { id: 'sapphire-back', n: '06', name: 'Caseback sapphire', text: 'A window onto the barrel and bridges.' },
     ],
     stepperLabel: 'Layer navigation',
+    layerWord: 'Layer',
+    ofWord: 'of',
     prev: 'Previous layer',
     next: 'Next layer',
+    prevShort: 'Previous',
+    nextShort: 'Next',
     partsLabel: 'Parts, front to back',
     alt: 'Exploded view of the CHRONOS ÉON 01 along its axis: sapphire, hands, dial, calibre, case and caseback.',
     c01Title: 'Barrel → train → escapement → balance',

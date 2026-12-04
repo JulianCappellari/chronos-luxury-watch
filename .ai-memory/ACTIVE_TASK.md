@@ -1,7 +1,12 @@
 # Active task
-- Status: IMPLEMENTATION DONE (phases 0-9), RF-07 BLOCKED. No task in progress.
-- Task ID: CHRONOS-IMPL-F1-F9 (done)
-- Agent: Claude Sonnet 5.5 · Updated 2026-12-02
-- Git: repo initialised on `main` (user authorized), **no commits**, nothing pushed.
-- Pending user decisions: author name + contact URL (A-02; edit src/content/site.ts), whether to commit, deploy host (headers in out/_headers after `npm run csp`), CX-01..CX-08 requests to Codex.
-- Next precise action (if continuing): see handoffs/LATEST_HANDOFF.md "Next".
+- Status: DONE
+- Task ID: CHRONOS-CUT-03
+- Prompt ID: P-20261203-002
+- Agent: Claude Sonnet 5.5
+- Updated: 2026-12-03 America/Argentina/Buenos_Aires
+- Baseline: HEAD 5ee3b3c plus the uncommitted CHRONOS-CUT-02 worktree (all local changes preserved). Base build kept for comparison.
+- Objective: connect Craft with Precision, clarify Precision hierarchy and controls, try one macro improvement. Keep opening, sapphire iris, 12 combinations, share links, data saving and reduced motion.
+- Implemented: 16-frame camera pull-back (strap/lug macro to the closed watch), Precision overlap with `data-live` handover, static equivalent, Precision layer buttons (roving focus, mobile chip rail, 14 px minimum), Heart macro re-rendered (2x supersample, 48-unit shadow raster).
+- Verification: typecheck, lint, 74 unit, build, budgets (JS 167.2 KiB gz), CSP, 188 asset hashes, Playwright 72 passed, 26 skipped, 2 load-dependent failures that pass alone (hero skip intro, axe motion edition timeout) plus the known idle-rAF expected failure.
+- Evidence: [review](../docs/visual-review/craft-precision/REVIEW.md), [session](sessions/CHRONOS-CUT-03.md), [handoff](handoffs/LATEST_HANDOFF.md).
+- Open: real GPU/INP, Safari/Firefox, screen reader, ScrollTrigger idle callbacks (untouched), Heart video not re-rendered, G-3D and author contact data.

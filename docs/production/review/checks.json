@@ -1,13 +1,13 @@
 {
-  "files": 138,
-  "bytes": 22633200,
+  "files": 188,
+  "bytes": 25418134,
   "formats": {
-    "webp": 113,
+    "webp": 162,
     "svg": 3,
     "glb": 1,
     "png": 8,
     "hdr": 1,
-    "mp4": 7,
+    "mp4": 8,
     "webm": 5
   },
   "video": {

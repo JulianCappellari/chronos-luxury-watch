@@ -3,6 +3,7 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useState } 
 import {
   DEFAULT_CAPABILITIES,
   detectCapabilities,
+  motionStorage,
   readMotionPref,
   resolveMotion,
   tierFor,
@@ -47,13 +48,13 @@ export function ExperienceProvider({ children }: { children: React.ReactNode }) 
     // Capability detection needs the browser; running it post-hydration is the intended one-time sync.
     // eslint-disable-next-line react-hooks/set-state-in-effect
     setCaps(detected);
-    setPref(readMotionPref(window.localStorage));
+    setPref(readMotionPref(motionStorage(window)));
     syncRootMotion(detected.reducedMotion);
 
     const mql = window.matchMedia('(prefers-reduced-motion: reduce)');
     const onMotion = () =>
       setCaps((c) => {
-        const next = { ...c, systemReducedMotion: mql.matches, ...resolveMotion(mql.matches, readMotionPref(window.localStorage)) };
+        const next = { ...c, systemReducedMotion: mql.matches, ...resolveMotion(mql.matches, readMotionPref(motionStorage(window))) };
         syncRootMotion(next.reducedMotion);
         return next;
       });
@@ -73,7 +74,7 @@ export function ExperienceProvider({ children }: { children: React.ReactNode }) 
   }, []);
 
   const setMotionPref = useCallback((pref: MotionPref) => {
-    writeMotionPref(window.localStorage, pref);
+    writeMotionPref(motionStorage(window), pref);
     setPref(pref);
     setCaps((c) => {
       const next = { ...c, ...resolveMotion(c.systemReducedMotion, pref) };

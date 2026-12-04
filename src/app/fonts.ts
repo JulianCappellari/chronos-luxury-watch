@@ -14,7 +14,6 @@ export const display = localFont({
 export const sans = localFont({
   src: [
     { path: '../../node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2', weight: '100 900', style: 'normal' },
-    { path: '../../node_modules/@fontsource-variable/inter/files/inter-latin-ext-wght-normal.woff2', weight: '100 900', style: 'normal' },
   ],
   variable: '--font-sans',
   display: 'swap',

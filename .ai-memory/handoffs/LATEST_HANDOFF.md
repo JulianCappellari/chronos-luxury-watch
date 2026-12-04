@@ -1,28 +1,21 @@
 # Latest handoff
-- From: Claude Sonnet 5.5 (implementation) · 2026-12-02. Entry points: README.md, docs/REPORT.md, docs/visual-review/RUBRIC.md, docs/planning/DECISION_LOG.md (ADR-19..23).
-- Git: initialised (`main`), no commits, no remote.
 
-## Verified (real runs, Chromium + SwiftShader)
-typecheck, lint, 73 unit tests, build, budgets (JS 160.7 KB gz / 170), CSP 0 violations (`npm run csp`), e2e 51 passed / 21 skipped (desktop-1440 + mobile-390), axe 0 serious/critical, CLS 0.002 desktop / 0.015 mobile, transfer at load 301 KB mobile, full scroll 5.9 MB. Validator `validate-project.py`: PASS documental. Visual review with opened captures: docs/visual-review/ (RUBRIC.md).
+- Agent: Claude Sonnet 5.5 · 2026-12-03 Buenos Aires · CHRONOS-CUT-03.
+- Checkout: `main`, HEAD `5ee3b3c`, local edited worktree (CUT-02 and CUT-03 changes uncommitted). No commit, no deployment.
+- Read [review and comparisons](../../docs/visual-review/craft-precision/REVIEW.md) and [session](../sessions/CHRONOS-CUT-03.md). CUT-02 evidence: [directors-cut review](../../docs/visual-review/directors-cut/REVIEW.md).
 
-## Architecture in one paragraph
-Next export, one page. Scenes are client components with `useScene` (lazy GSAP). Pinned scenes are CSS `position: sticky` stages inside tall sections (data-motion="on" set by the scene; heights in globals.css must match src/content/geometry.ts PIN); ScrollTrigger only reads progress. Hero = WebGL2 shader (src/webgl/meridian) on desktop, Codex clip on mobile/no WebGL2, lit poster on reduced. Configurator state in URL (reducer + useConfigurator). No three/R3F (G-3D NO-GO).
+## Implemented
+- Craft ends with a rendered camera pull-back (`public/assets/chronos/sequences/bridge`, 16 frames + layers 00) drawn on a canvas over the plates and scaled to Precision's viewer rect. Precision overlaps the last 100svh of Craft (`.craft[data-motion=on] + .precision[data-motion=on]`) and stays hidden until `data-live=true` (pin top at viewport top, from `getBoundingClientRect`). Craft pin: `--k` 3.6 desktop / 3.1 mobile with `data-bridge`; `PIN.craftBridge` mirrors it.
+- Static equivalent: `.craft__bridge-still` (reduced motion / no JS); data saving requests no bridge frames.
+- Chapter nav ignores Precision while `data-live=false`; MutationObserver settles the handover.
+- Precision: six layer buttons (active layer shows its text, `aria-current=step`, roving focus, arrows/Home/End), chip rail on mobile, short Previous/Next labels with full accessible names, 14 px minimum.
+- Heart macro re-rendered: `python production/chronos/macro_study.py --apply` (`CHRONOS_SHADOW_VOLUME` is opt-in in Studio.cs).
+- Tools: `scripts/capture-craft-precision.mjs`, `capture-precision-ui.mjs`, `capture-macro.mjs`, `contact-sheet.py`; asset pack: `python production/chronos/verify.py` then `node scripts/gen-asset-manifest.mjs` (188 files).
 
-## Not done / open
-- RF-07 3D viewer BLOCKED (needs CX-07 or a real GPU to measure FPS).
-- Author name/URL (A-02): CTA is disabled and labelled until src/content/site.ts is filled (set contactReady true).
-- Quality issues open: S7 (asset fidelity, external), S11 (11-13 px labels), D1 (craft->precision).
-- Known FAIL: idle rAF ~115/s from GSAP ScrollTrigger keep-alive (test is expect-fail in quality.spec.ts).
-- NOT_RUN: screen reader, GPU FPS/LCP/INP, Safari/Firefox, physical devices, numeric contrast over image frames.
-- Not deployed. Codex requests CX-01..CX-08 not issued.
+## Verification
+- typecheck, lint, 74 unit, build, budgets (JS 167.2 / 170 KiB), CSP, 188 hashes: pass.
+- Playwright full run: 72 passed, 26 skipped, 2 failed under 3-worker load (hero skip intro; axe motion edition hit the 60 s timeout). Both pass alone (axe: 18 s, no violations; hero: 3 of 3). Idle-rAF failure is the known expected one. New spec: `tests/e2e/craft-precision.spec.ts` (all pass).
 
-## Gotchas learned
-- Tailwind has a `.overline` utility (use `.eyebrow`). GSAP pins caused CLS ~8: do not reintroduce `pin: true`.
-- Playwright uses port 4321 (never reuse servers); another local project squats 4173. A stale `serve-out` may hold 4317/4318/4319 (cannot be killed from the tool; harmless).
-- Heredocs with many quotes can fail wholesale in Bash; use the Write tool.
-- `gsap.matchMedia` only runs when one condition matches: mock `(min-width)` as true in jsdom tests.
-
-## Next
-1. User: provide author name + contact URL -> edit src/content/site.ts (contactReady: true); decide on first commit.
-2. Optional: issue CX-01..CX-08 to Codex; re-run `npm run capture` + `node scripts/matrix.mjs` after assets change.
-3. Optional: revisit S11 label sizes and D1 (craft->precision) with the user.
+## Open
+- Real GPU/FPS/INP, Safari/Firefox, screen reader. ScrollTrigger idle callbacks left as they were. Heart video not re-rendered. G-3D and author contact remain gated.
+- Preserve: model, asset metadata, CSS sticky layouts, no eager sequence downloads.

@@ -17,11 +17,11 @@ test.describe('hero (motion on)', () => {
     await expect.poll(() => img.evaluate((i: HTMLImageElement) => i.complete && i.naturalWidth > 0)).toBe(true);
     await page.waitForTimeout(1500);
     const mobile = isMobileProject(info.project.name);
-    const first = order.find((u) => /origin-(desktop|silhouette)|origin-portrait/.test(u));
+    const first = order.find((u) => /origin-(desktop|silhouette)|origin-cut/.test(u));
     expect(first, `requests: ${order.join(', ')}`).toBeTruthy();
     const macroIdx = order.findIndex((u) => u.includes('heart-macro'));
     if (macroIdx >= 0) expect(order.indexOf(first!)).toBeLessThan(macroIdx);
-    expect(order.some((u) => u.endsWith(mobile ? 'origin-portrait.webp' : 'origin-desktop.webp'))).toBe(true);
+    expect(order.some((url) => mobile ? /origin-cut(-compact)?\.webp$/.test(url) : url.endsWith('origin-desktop.webp'))).toBe(true);
   });
 
   test('engine: shader on desktop, clip on mobile; skip intro works from the keyboard', async ({ page }, info) => {
@@ -32,7 +32,7 @@ test.describe('hero (motion on)', () => {
       await expect(page.locator('.origin')).toHaveAttribute('data-engine', 'video');
       await expect(page.locator('.origin__video video').first()).toBeAttached({ timeout: 10_000 });
       await expect(page.locator('.origin__video source[src$="origin.webm"]')).toHaveCount(0); // mobile uses the vertical mp4 only
-      await expect(page.locator('.origin__video source[src$="origin-mobile.mp4"]')).toHaveCount(1);
+      await expect(page.locator('.origin__video source[src$="origin-cut-mobile.mp4"]')).toHaveCount(1);
     } else {
       await expect(page.locator('.origin')).toHaveAttribute('data-engine', 'shader');
       await expect(page.locator('.origin')).toHaveAttribute('data-shader-ready', 'true', { timeout: 15_000 });

@@ -22,7 +22,7 @@ interface Props {
 }
 
 const URLS = () => ({
-  dark: asset('hero/origin-silhouette.webp').url,
+  dark: asset('hero/origin-registered-dark.webp').url,
   lit: asset('hero/origin-desktop.webp').url,
   depth: asset('textures/origin-desktop-depth.png').url,
   mask: asset('textures/origin-desktop-mask.png').url,

@@ -16,7 +16,7 @@ export const viewport: Viewport = { themeColor: '#080a0d', colorScheme: 'dark' }
  * Runs before first paint: marks <html> with `js-motion` only when JS runs and motion is allowed, so the dark
  * silhouette overlay never appears without JS or under reduced motion (the lit poster is always the base).
  */
-const MOTION_BOOT = `(function(){try{var d=document.documentElement,r=matchMedia('(prefers-reduced-motion: reduce)').matches,p=null;try{p=localStorage.getItem('chronos:motion')}catch(e){}if(!r&&p!=='reduced')d.classList.add('js-motion');d.dataset.motion=(r||p==='reduced')?'reduced':'full'}catch(e){}})();`;
+const MOTION_BOOT = `(function(){try{var d=document.documentElement,r=matchMedia('(prefers-reduced-motion: reduce)').matches,p=null;try{p=localStorage.getItem('chronos:motion')}catch(e){}d.dataset.motion=(r||p==='reduced')?'reduced':'full'}catch(e){}})();`;
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
